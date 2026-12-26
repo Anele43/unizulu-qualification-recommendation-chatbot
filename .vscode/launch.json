@@ -1,0 +1,20 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            // F5 (or Run and Debug > "UniGuide: website + API") starts the
+            // backend, which also serves the frontend at http://127.0.0.1:8000
+            // and, because it listens on 0.0.0.0, to other devices on the
+            // same Wi-Fi at http://<this computer's IP>:8000
+            "name": "UniGuide: website + API",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "uvicorn",
+            "args": ["app:app", "--reload", "--host", "0.0.0.0", "--port", "8000"],
+            "cwd": "${workspaceFolder}/backend",
+            "python": "${workspaceFolder}/backend/venv/Scripts/python.exe",
+            "jinja": true,
+            "justMyCode": true
+        }
+    ]
+}

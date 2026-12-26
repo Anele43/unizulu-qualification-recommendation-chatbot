@@ -1,0 +1,2984 @@
+{
+  "source": "UNIZULU catalogue imported from the supplied MySQL dump on 2026-09-23.",
+  "aps_scale": {
+    "0": 1,
+    "1": 1,
+    "2": 1,
+    "3": 1,
+    "4": 1,
+    "5": 1,
+    "6": 1,
+    "7": 1,
+    "8": 1,
+    "9": 1,
+    "10": 1,
+    "11": 1,
+    "12": 1,
+    "13": 1,
+    "14": 1,
+    "15": 1,
+    "16": 1,
+    "17": 1,
+    "18": 1,
+    "19": 1,
+    "20": 1,
+    "21": 1,
+    "22": 1,
+    "23": 1,
+    "24": 1,
+    "25": 1,
+    "26": 1,
+    "27": 1,
+    "28": 1,
+    "29": 1,
+    "30": 2,
+    "31": 2,
+    "32": 2,
+    "33": 2,
+    "34": 2,
+    "35": 2,
+    "36": 2,
+    "37": 2,
+    "38": 2,
+    "39": 2,
+    "40": 3,
+    "41": 3,
+    "42": 3,
+    "43": 3,
+    "44": 3,
+    "45": 3,
+    "46": 3,
+    "47": 3,
+    "48": 3,
+    "49": 3,
+    "50": 4,
+    "51": 4,
+    "52": 4,
+    "53": 4,
+    "54": 4,
+    "55": 4,
+    "56": 4,
+    "57": 4,
+    "58": 4,
+    "59": 4,
+    "60": 5,
+    "61": 5,
+    "62": 5,
+    "63": 5,
+    "64": 5,
+    "65": 5,
+    "66": 5,
+    "67": 5,
+    "68": 5,
+    "69": 5,
+    "70": 6,
+    "71": 6,
+    "72": 6,
+    "73": 6,
+    "74": 6,
+    "75": 6,
+    "76": 6,
+    "77": 6,
+    "78": 6,
+    "79": 6,
+    "80": 7,
+    "81": 7,
+    "82": 7,
+    "83": 7,
+    "84": 7,
+    "85": 7,
+    "86": 7,
+    "87": 7,
+    "88": 7,
+    "89": 7,
+    "90": 7,
+    "91": 7,
+    "92": 7,
+    "93": 7,
+    "94": 7,
+    "95": 7,
+    "96": 7,
+    "97": 7,
+    "98": 7,
+    "99": 7,
+    "100": 7
+  },
+  "faculties": [
+    {
+      "id": "fed",
+      "name": "Faculty of Education",
+      "code": "FED"
+    },
+    {
+      "id": "fcal",
+      "name": "Faculty of Commerce, Administration and Law",
+      "code": "FCAL"
+    },
+    {
+      "id": "fsae",
+      "name": "Faculty of Science, Agriculture and Engineering",
+      "code": "FSAE"
+    },
+    {
+      "id": "fhss",
+      "name": "Faculty of Humanities and Social Sciences",
+      "code": "FHSS"
+    }
+  ],
+  "departments": [
+    {
+      "id": 1,
+      "name": "Department of Accounting and Auditing",
+      "code": "DAA",
+      "faculty": "fcal"
+    },
+    {
+      "id": 2,
+      "name": "Department of Business Management",
+      "code": "DBM",
+      "faculty": "fcal"
+    },
+    {
+      "id": 3,
+      "name": "Department of Economics",
+      "code": "DEC",
+      "faculty": "fcal"
+    },
+    {
+      "id": 4,
+      "name": "Department of Public Administration",
+      "code": "DPA",
+      "faculty": "fcal"
+    },
+    {
+      "id": 5,
+      "name": "Department of Law",
+      "code": "LAW",
+      "faculty": "fcal"
+    },
+    {
+      "id": 6,
+      "name": "Agriculture",
+      "code": "AGR",
+      "faculty": "fsae"
+    },
+    {
+      "id": 7,
+      "name": "Biochemistry and Microbiology",
+      "code": "BCM",
+      "faculty": "fsae"
+    },
+    {
+      "id": 8,
+      "name": "Botany",
+      "code": "BOT",
+      "faculty": "fsae"
+    },
+    {
+      "id": 9,
+      "name": "Chemistry",
+      "code": "CHE",
+      "faculty": "fsae"
+    },
+    {
+      "id": 10,
+      "name": "Computer Science",
+      "code": "CSC",
+      "faculty": "fsae"
+    },
+    {
+      "id": 11,
+      "name": "Consumer Sciences",
+      "code": "CON",
+      "faculty": "fsae"
+    },
+    {
+      "id": 12,
+      "name": "Engineering",
+      "code": "ENG",
+      "faculty": "fsae"
+    },
+    {
+      "id": 13,
+      "name": "Geography and Environmental Studies",
+      "code": "GES",
+      "faculty": "fsae"
+    },
+    {
+      "id": 14,
+      "name": "Human Movement Science",
+      "code": "HMS",
+      "faculty": "fsae"
+    },
+    {
+      "id": 15,
+      "name": "Hydrology",
+      "code": "HYD",
+      "faculty": "fsae"
+    },
+    {
+      "id": 16,
+      "name": "Mathematical Sciences",
+      "code": "MAT",
+      "faculty": "fsae"
+    },
+    {
+      "id": 17,
+      "name": "Nursing Science",
+      "code": "NUR",
+      "faculty": "fsae"
+    },
+    {
+      "id": 18,
+      "name": "Physics",
+      "code": "PHY",
+      "faculty": "fsae"
+    },
+    {
+      "id": 19,
+      "name": "Science Access (Foundation Programme)",
+      "code": "SAF",
+      "faculty": "fsae"
+    },
+    {
+      "id": 20,
+      "name": "Zoology",
+      "code": "ZOO",
+      "faculty": "fsae"
+    },
+    {
+      "id": 21,
+      "name": "Foundation Phase Education",
+      "code": "FPE",
+      "faculty": "fed"
+    },
+    {
+      "id": 22,
+      "name": "Intermediate Phase Education",
+      "code": "IPE",
+      "faculty": "fed"
+    },
+    {
+      "id": 23,
+      "name": "Senior Phase and Further Education and Training",
+      "code": "SPFET",
+      "faculty": "fed"
+    },
+    {
+      "id": 24,
+      "name": "Anthropology and Development Studies",
+      "code": "ADS",
+      "faculty": "fhss"
+    },
+    {
+      "id": 25,
+      "name": "Communication Science",
+      "code": "COM",
+      "faculty": "fhss"
+    },
+    {
+      "id": 26,
+      "name": "Geography and Environmental Studies",
+      "code": "GES",
+      "faculty": "fhss"
+    },
+    {
+      "id": 27,
+      "name": "History",
+      "code": "HIS",
+      "faculty": "fhss"
+    },
+    {
+      "id": 28,
+      "name": "Information Studies",
+      "code": "INF",
+      "faculty": "fhss"
+    },
+    {
+      "id": 29,
+      "name": "Industrial Sociology",
+      "code": "INS",
+      "faculty": "fhss"
+    },
+    {
+      "id": 30,
+      "name": "Linguistics and Literature",
+      "code": "LAL",
+      "faculty": "fhss"
+    },
+    {
+      "id": 31,
+      "name": "Philosophy and Psychology",
+      "code": "PHP",
+      "faculty": "fhss"
+    },
+    {
+      "id": 32,
+      "name": "Political and International Studies",
+      "code": "PIS",
+      "faculty": "fhss"
+    },
+    {
+      "id": 33,
+      "name": "Social Work",
+      "code": "SWK",
+      "faculty": "fhss"
+    },
+    {
+      "id": 34,
+      "name": "Sociology",
+      "code": "SOC",
+      "faculty": "fhss"
+    },
+    {
+      "id": 35,
+      "name": "Drama and Performance Studies",
+      "code": "DPS",
+      "faculty": "fhss"
+    },
+    {
+      "id": 36,
+      "name": "Tourism Studies",
+      "code": "TOU",
+      "faculty": "fhss"
+    }
+  ],
+  "subjects": [
+    "accounting",
+    "afrikaans",
+    "agricultural sciences",
+    "business studies",
+    "civil technology",
+    "computer applications technology",
+    "consumer studies",
+    "dramatic arts",
+    "economics",
+    "electrical technology",
+    "engineering graphics and design",
+    "english",
+    "geography",
+    "history",
+    "hospitality studies",
+    "information technology",
+    "isixhosa",
+    "isizulu",
+    "itsonga",
+    "life orientation",
+    "life sciences",
+    "mathematical literacy",
+    "mathematics",
+    "mechanical technology",
+    "music",
+    "physical education",
+    "physical science",
+    "religion studies",
+    "sepedi",
+    "sesotho",
+    "setswana",
+    "siswati",
+    "tourism",
+    "tshivenda",
+    "visual arts"
+  ],
+  "qualifications": [
+    {
+      "code": "Q-001",
+      "name": "B Admin: Public Administration and Business Management",
+      "faculty": "fcal",
+      "faculty_name": "Faculty of Commerce, Administration and Law",
+      "department": "Department of Public Administration",
+      "department_code": "DPA",
+      "duration_years": 3,
+      "min_aps": 28,
+      "admission_requirements": "NSC Degree endorsement with English level 4 and Mathematics level 3 or Mathematical Literacy level 4",
+      "required_subjects": {
+        "mathematics": 3,
+        "english": 4
+      },
+      "recommended_subjects": [],
+      "interests": [
+        "business",
+        "accounting",
+        "mathematics"
+      ],
+      "keywords": [
+        "b admin: public administration and business management",
+        "b admin public administration and business management",
+        "department of public administration"
+      ]
+    },
+    {
+      "code": "Q-002",
+      "name": "B Admin: Public Administration and Economics",
+      "faculty": "fcal",
+      "faculty_name": "Faculty of Commerce, Administration and Law",
+      "department": "Department of Public Administration",
+      "department_code": "DPA",
+      "duration_years": 3,
+      "min_aps": 28,
+      "admission_requirements": "NSC Degree endorsement with English level 4 and Mathematics level 3 or Mathematical Literacy level 4",
+      "required_subjects": {
+        "mathematics": 3,
+        "english": 4
+      },
+      "recommended_subjects": [],
+      "interests": [],
+      "keywords": [
+        "b admin: public administration and economics",
+        "b admin public administration and economics",
+        "department of public administration"
+      ]
+    },
+    {
+      "code": "Q-003",
+      "name": "B Admin: Public Administration and Human Resources",
+      "faculty": "fcal",
+      "faculty_name": "Faculty of Commerce, Administration and Law",
+      "department": "Department of Public Administration",
+      "department_code": "DPA",
+      "duration_years": 3,
+      "min_aps": 28,
+      "admission_requirements": "NSC Degree Endorsement with English level 4 and Mathematics level 3 or Mathematical Literacy level 4",
+      "required_subjects": {
+        "mathematics": 3,
+        "english": 4
+      },
+      "recommended_subjects": [],
+      "interests": [],
+      "keywords": [
+        "b admin: public administration and human resources",
+        "b admin public administration and human resources",
+        "department of public administration"
+      ]
+    },
+    {
+      "code": "Q-004",
+      "name": "B Admin: Public Administration and Political Science",
+      "faculty": "fcal",
+      "faculty_name": "Faculty of Commerce, Administration and Law",
+      "department": "Department of Public Administration",
+      "department_code": "DPA",
+      "duration_years": 3,
+      "min_aps": 28,
+      "admission_requirements": "NSC Degree Endorsement with English level 4 and Mathematics level 3 or Mathematical Literacy level 4",
+      "required_subjects": {
+        "mathematics": 3,
+        "english": 4
+      },
+      "recommended_subjects": [],
+      "interests": [],
+      "keywords": [
+        "b admin: public administration and political science",
+        "b admin public administration and political science",
+        "department of public administration"
+      ]
+    },
+    {
+      "code": "Q-005",
+      "name": "B Com (Accounting and Economics)",
+      "faculty": "fcal",
+      "faculty_name": "Faculty of Commerce, Administration and Law",
+      "department": "Department of Accounting and Auditing",
+      "department_code": "DAA",
+      "duration_years": 3,
+      "min_aps": 28,
+      "admission_requirements": "NSC Degree Endorsement with English level 4 and Mathematics level 3 or Mathematical Literacy level 6",
+      "required_subjects": {
+        "mathematics": 3,
+        "english": 4
+      },
+      "recommended_subjects": [],
+      "interests": [
+        "business",
+        "accounting",
+        "mathematics"
+      ],
+      "keywords": [
+        "b com (accounting and economics)",
+        "b com accounting and economics",
+        "department of accounting and auditing"
+      ]
+    },
+    {
+      "code": "Q-006",
+      "name": "B Com (Accounting and Economics) 4 years",
+      "faculty": "fcal",
+      "faculty_name": "Faculty of Commerce, Administration and Law",
+      "department": "Department of Accounting and Auditing",
+      "department_code": "DAA",
+      "duration_years": 4,
+      "min_aps": 26,
+      "admission_requirements": "NSC Degree Endorsement with English level 3 and Mathematics level 3 or Mathematical Literacy level 4",
+      "required_subjects": {
+        "mathematics": 3,
+        "english": 3
+      },
+      "recommended_subjects": [],
+      "interests": [
+        "business",
+        "accounting",
+        "mathematics"
+      ],
+      "keywords": [
+        "b com (accounting and economics) 4 years",
+        "b com accounting and economics 4 years",
+        "department of accounting and auditing"
+      ]
+    },
+    {
+      "code": "Q-007",
+      "name": "B Com (Accounting) 4 years",
+      "faculty": "fcal",
+      "faculty_name": "Faculty of Commerce, Administration and Law",
+      "department": "Department of Accounting and Auditing",
+      "department_code": "DAA",
+      "duration_years": 4,
+      "min_aps": 26,
+      "admission_requirements": "NSC Degree Endorsement with English level 3 and Mathematics level 3 or Mathematical Literacy level 4",
+      "required_subjects": {
+        "mathematics": 3,
+        "english": 3
+      },
+      "recommended_subjects": [],
+      "interests": [
+        "business",
+        "accounting",
+        "mathematics"
+      ],
+      "keywords": [
+        "b com (accounting) 4 years",
+        "b com accounting 4 years",
+        "department of accounting and auditing"
+      ]
+    },
+    {
+      "code": "Q-008",
+      "name": "B Com (Banking and Business Management)",
+      "faculty": "fcal",
+      "faculty_name": "Faculty of Commerce, Administration and Law",
+      "department": "Department of Business Management",
+      "department_code": "DBM",
+      "duration_years": 3,
+      "min_aps": 28,
+      "admission_requirements": "NSC Degree Endorsement with English level 4 and Mathematics level 3 or Mathematical Literacy level 6",
+      "required_subjects": {
+        "mathematics": 3,
+        "english": 4
+      },
+      "recommended_subjects": [],
+      "interests": [
+        "business",
+        "accounting",
+        "mathematics"
+      ],
+      "keywords": [
+        "b com (banking and business management)",
+        "b com banking and business management",
+        "department of business management"
+      ]
+    },
+    {
+      "code": "Q-009",
+      "name": "B Com (Banking and Business Management) 4 years",
+      "faculty": "fcal",
+      "faculty_name": "Faculty of Commerce, Administration and Law",
+      "department": "Department of Business Management",
+      "department_code": "DBM",
+      "duration_years": 4,
+      "min_aps": 26,
+      "admission_requirements": "NSC Degree Endorsement with English level 3 and Mathematics level 3 or Mathematical Literacy level 4",
+      "required_subjects": {
+        "mathematics": 3,
+        "english": 3
+      },
+      "recommended_subjects": [],
+      "interests": [
+        "business",
+        "accounting",
+        "mathematics"
+      ],
+      "keywords": [
+        "b com (banking and business management) 4 years",
+        "b com banking and business management 4 years",
+        "department of business management"
+      ]
+    },
+    {
+      "code": "Q-010",
+      "name": "B Com (Business Management and Accounting)",
+      "faculty": "fcal",
+      "faculty_name": "Faculty of Commerce, Administration and Law",
+      "department": "Department of Business Management",
+      "department_code": "DBM",
+      "duration_years": 3,
+      "min_aps": 28,
+      "admission_requirements": "NSC Degree Endorsement with English level 4 and Mathematics level 3 or Mathematical Literacy level 6",
+      "required_subjects": {
+        "mathematics": 3,
+        "english": 4
+      },
+      "recommended_subjects": [],
+      "interests": [
+        "business",
+        "accounting",
+        "mathematics"
+      ],
+      "keywords": [
+        "b com (business management and accounting)",
+        "b com business management and accounting",
+        "department of business management"
+      ]
+    },
+    {
+      "code": "Q-011",
+      "name": "B Com (Business Management and Accounting) 4 years",
+      "faculty": "fcal",
+      "faculty_name": "Faculty of Commerce, Administration and Law",
+      "department": "Department of Business Management",
+      "department_code": "DBM",
+      "duration_years": 4,
+      "min_aps": 26,
+      "admission_requirements": "NSC Degree Endorsement with English level 3 and Mathematics level 3 or Mathematical Literacy level 4",
+      "required_subjects": {
+        "mathematics": 3,
+        "english": 3
+      },
+      "recommended_subjects": [],
+      "interests": [
+        "business",
+        "accounting",
+        "mathematics"
+      ],
+      "keywords": [
+        "b com (business management and accounting) 4 years",
+        "b com business management and accounting 4 years",
+        "department of business management"
+      ]
+    },
+    {
+      "code": "Q-012",
+      "name": "B Com (Business Management and Economics)",
+      "faculty": "fcal",
+      "faculty_name": "Faculty of Commerce, Administration and Law",
+      "department": "Department of Business Management",
+      "department_code": "DBM",
+      "duration_years": 3,
+      "min_aps": 28,
+      "admission_requirements": "NSC Degree Endorsement with English level 4 and Mathematics level 3 or Mathematical Literacy level 6",
+      "required_subjects": {
+        "mathematics": 3,
+        "english": 4
+      },
+      "recommended_subjects": [],
+      "interests": [
+        "business",
+        "accounting",
+        "mathematics"
+      ],
+      "keywords": [
+        "b com (business management and economics)",
+        "b com business management and economics",
+        "department of business management"
+      ]
+    },
+    {
+      "code": "Q-013",
+      "name": "B Com (Business Management and Economics) 4 years",
+      "faculty": "fcal",
+      "faculty_name": "Faculty of Commerce, Administration and Law",
+      "department": "Department of Business Management",
+      "department_code": "DBM",
+      "duration_years": 4,
+      "min_aps": 26,
+      "admission_requirements": "NSC Degree Endorsement with English level 3 and Mathematics level 3 or Mathematical Literacy level 4",
+      "required_subjects": {
+        "mathematics": 3,
+        "english": 3
+      },
+      "recommended_subjects": [],
+      "interests": [
+        "business",
+        "accounting",
+        "mathematics"
+      ],
+      "keywords": [
+        "b com (business management and economics) 4 years",
+        "b com business management and economics 4 years",
+        "department of business management"
+      ]
+    },
+    {
+      "code": "Q-014",
+      "name": "B Com (Business Management and Human Resource Management) 4 years",
+      "faculty": "fcal",
+      "faculty_name": "Faculty of Commerce, Administration and Law",
+      "department": "Department of Business Management",
+      "department_code": "DBM",
+      "duration_years": 4,
+      "min_aps": 26,
+      "admission_requirements": "NSC Degree Endorsement with English level 3 and Mathematics level 3 or Mathematical Literacy level 4",
+      "required_subjects": {
+        "mathematics": 3,
+        "english": 3
+      },
+      "recommended_subjects": [],
+      "interests": [
+        "business",
+        "accounting",
+        "mathematics"
+      ],
+      "keywords": [
+        "b com (business management and human resource management) 4 years",
+        "b com business management and human resource management 4 years",
+        "department of business management"
+      ]
+    },
+    {
+      "code": "Q-015",
+      "name": "B Com (Economics and Banking)",
+      "faculty": "fcal",
+      "faculty_name": "Faculty of Commerce, Administration and Law",
+      "department": "Department of Economics",
+      "department_code": "DEC",
+      "duration_years": 3,
+      "min_aps": 28,
+      "admission_requirements": "NSC Degree Endorsement with English level 4 and Mathematics level 3 or Mathematical Literacy level 6",
+      "required_subjects": {
+        "mathematics": 3,
+        "english": 4
+      },
+      "recommended_subjects": [],
+      "interests": [],
+      "keywords": [
+        "b com (economics and banking)",
+        "b com economics and banking",
+        "department of economics"
+      ]
+    },
+    {
+      "code": "Q-016",
+      "name": "B Com (Economics and Banking) 4 years",
+      "faculty": "fcal",
+      "faculty_name": "Faculty of Commerce, Administration and Law",
+      "department": "Department of Economics",
+      "department_code": "DEC",
+      "duration_years": 4,
+      "min_aps": 26,
+      "admission_requirements": "NSC Degree Endorsement with English level 3 and Mathematics level 3 or Mathematical Literacy level 4",
+      "required_subjects": {
+        "mathematics": 3,
+        "english": 3
+      },
+      "recommended_subjects": [],
+      "interests": [],
+      "keywords": [
+        "b com (economics and banking) 4 years",
+        "b com economics and banking 4 years",
+        "department of economics"
+      ]
+    },
+    {
+      "code": "Q-017",
+      "name": "B Com (Economics and Human Resource Management)",
+      "faculty": "fcal",
+      "faculty_name": "Faculty of Commerce, Administration and Law",
+      "department": "Department of Economics",
+      "department_code": "DEC",
+      "duration_years": 3,
+      "min_aps": 28,
+      "admission_requirements": "NSC Degree Endorsement with English level 4 and Mathematics level 3 or Mathematical Literacy level 6",
+      "required_subjects": {
+        "mathematics": 3,
+        "english": 4
+      },
+      "recommended_subjects": [],
+      "interests": [],
+      "keywords": [
+        "b com (economics and human resource management)",
+        "b com economics and human resource management",
+        "department of economics"
+      ]
+    },
+    {
+      "code": "Q-018",
+      "name": "B Com (Economics and Human Resources Management) 4 years",
+      "faculty": "fcal",
+      "faculty_name": "Faculty of Commerce, Administration and Law",
+      "department": "Department of Economics",
+      "department_code": "DEC",
+      "duration_years": 4,
+      "min_aps": 26,
+      "admission_requirements": "NSC Degree Endorsement with English level 3 and Mathematics level 3 or Mathematical Literacy level 4",
+      "required_subjects": {
+        "mathematics": 3,
+        "english": 3
+      },
+      "recommended_subjects": [],
+      "interests": [],
+      "keywords": [
+        "b com (economics and human resources management) 4 years",
+        "b com economics and human resources management 4 years",
+        "department of economics"
+      ]
+    },
+    {
+      "code": "Q-019",
+      "name": "B Com (Human Resource Management and Business Management)",
+      "faculty": "fcal",
+      "faculty_name": "Faculty of Commerce, Administration and Law",
+      "department": "Department of Business Management",
+      "department_code": "DBM",
+      "duration_years": 3,
+      "min_aps": 28,
+      "admission_requirements": "NSC Degree Endorsement with English level 4 and Mathematics level 3 or Mathematical Literacy level 6",
+      "required_subjects": {
+        "mathematics": 3,
+        "english": 4
+      },
+      "recommended_subjects": [],
+      "interests": [
+        "business",
+        "accounting",
+        "mathematics"
+      ],
+      "keywords": [
+        "b com (human resource management and business management)",
+        "b com human resource management and business management",
+        "department of business management"
+      ]
+    },
+    {
+      "code": "Q-020",
+      "name": "B Com (Management Information Systems)",
+      "faculty": "fcal",
+      "faculty_name": "Faculty of Commerce, Administration and Law",
+      "department": "Department of Business Management",
+      "department_code": "DBM",
+      "duration_years": 3,
+      "min_aps": 28,
+      "admission_requirements": "NSC Degree Endorsement with English level 4 and Mathematics level 4",
+      "required_subjects": {
+        "mathematics": 4,
+        "english": 4
+      },
+      "recommended_subjects": [],
+      "interests": [],
+      "keywords": [
+        "b com (management information systems)",
+        "b com management information systems",
+        "department of business management"
+      ]
+    },
+    {
+      "code": "Q-021",
+      "name": "B Com (Management Information Systems) 4 years",
+      "faculty": "fcal",
+      "faculty_name": "Faculty of Commerce, Administration and Law",
+      "department": "Department of Business Management",
+      "department_code": "DBM",
+      "duration_years": 4,
+      "min_aps": 26,
+      "admission_requirements": "NSC Degree Endorsement with English level 3 and Mathematics level 3 or Mathematical Literacy level 4",
+      "required_subjects": {
+        "mathematics": 3,
+        "english": 3
+      },
+      "recommended_subjects": [],
+      "interests": [],
+      "keywords": [
+        "b com (management information systems) 4 years",
+        "b com management information systems 4 years",
+        "department of business management"
+      ]
+    },
+    {
+      "code": "Q-022",
+      "name": "B Com Accounting Science",
+      "faculty": "fcal",
+      "faculty_name": "Faculty of Commerce, Administration and Law",
+      "department": "Department of Accounting and Auditing",
+      "department_code": "DAA",
+      "duration_years": 4,
+      "min_aps": 28,
+      "admission_requirements": "NSC Degree Endorsement with English level 4 and Mathematics level 4",
+      "required_subjects": {
+        "mathematics": 4,
+        "english": 4
+      },
+      "recommended_subjects": [],
+      "interests": [
+        "business",
+        "accounting",
+        "mathematics"
+      ],
+      "keywords": [
+        "b com accounting science",
+        "department of accounting and auditing"
+      ]
+    },
+    {
+      "code": "BCOM-ACC",
+      "name": "B Com in Accounting",
+      "faculty": "fcal",
+      "faculty_name": "Faculty of Commerce, Administration and Law",
+      "department": "Department of Accounting and Auditing",
+      "department_code": "DAA",
+      "duration_years": 3,
+      "min_aps": 28,
+      "admission_requirements": "NSC Degree Endorsement with English level 4 and Mathematics level 4",
+      "required_subjects": {
+        "mathematics": 4,
+        "english": 4
+      },
+      "recommended_subjects": [],
+      "interests": [
+        "business",
+        "accounting",
+        "mathematics"
+      ],
+      "keywords": [
+        "accounting",
+        "accountancy",
+        "commerce"
+      ]
+    },
+    {
+      "code": "Q-024",
+      "name": "B Laws",
+      "faculty": "fcal",
+      "faculty_name": "Faculty of Commerce, Administration and Law",
+      "department": "Department of Law",
+      "department_code": "LAW",
+      "duration_years": 4,
+      "min_aps": 30,
+      "admission_requirements": "NSC Degree Endorsement with English level 4 and Mathematics level 3 or Mathematical Literacy level 4",
+      "required_subjects": {
+        "mathematics": 3,
+        "english": 4
+      },
+      "recommended_subjects": [],
+      "interests": [],
+      "keywords": [
+        "b laws",
+        "department of law"
+      ]
+    },
+    {
+      "code": "Q-025",
+      "name": "Dip Co-Operatives Management",
+      "faculty": "fcal",
+      "faculty_name": "Faculty of Commerce, Administration and Law",
+      "department": "Department of Business Management",
+      "department_code": "DBM",
+      "duration_years": 3,
+      "min_aps": 24,
+      "admission_requirements": "NSC Diploma Endorsement with English level 3 and Mathematics level 3 or Mathematical Literacy level 4",
+      "required_subjects": {
+        "mathematics": 3,
+        "english": 3
+      },
+      "recommended_subjects": [],
+      "interests": [],
+      "keywords": [
+        "dip co-operatives management",
+        "dip co operatives management",
+        "department of business management"
+      ]
+    },
+    {
+      "code": "Q-026",
+      "name": "Dip Logistics Management",
+      "faculty": "fcal",
+      "faculty_name": "Faculty of Commerce, Administration and Law",
+      "department": "Department of Business Management",
+      "department_code": "DBM",
+      "duration_years": 3,
+      "min_aps": 24,
+      "admission_requirements": "NSC Diploma Endorsement with English level 3 and Mathematics level 3 or Mathematical Literacy level 4",
+      "required_subjects": {
+        "mathematics": 3,
+        "english": 3
+      },
+      "recommended_subjects": [],
+      "interests": [],
+      "keywords": [
+        "dip logistics management",
+        "department of business management"
+      ]
+    },
+    {
+      "code": "Q-027",
+      "name": "Dip Transport Management",
+      "faculty": "fcal",
+      "faculty_name": "Faculty of Commerce, Administration and Law",
+      "department": "Department of Business Management",
+      "department_code": "DBM",
+      "duration_years": 3,
+      "min_aps": 24,
+      "admission_requirements": "NSC Diploma Endorsement with English level 3 and Mathematics level 3 or Mathematical Literacy level 4",
+      "required_subjects": {
+        "mathematics": 3,
+        "english": 3
+      },
+      "recommended_subjects": [],
+      "interests": [],
+      "keywords": [
+        "dip transport management",
+        "department of business management"
+      ]
+    },
+    {
+      "code": "Q-028",
+      "name": "H Cert Accountancy",
+      "faculty": "fcal",
+      "faculty_name": "Faculty of Commerce, Administration and Law",
+      "department": "Department of Accounting and Auditing",
+      "department_code": "DAA",
+      "duration_years": 1,
+      "min_aps": 22,
+      "admission_requirements": "NSC Certificate Endorsement with English level 3 and Mathematics level 3 or Mathematical Literacy level 4",
+      "required_subjects": {
+        "mathematics": 3,
+        "english": 3
+      },
+      "recommended_subjects": [],
+      "interests": [
+        "business",
+        "accounting",
+        "mathematics"
+      ],
+      "keywords": [
+        "h cert accountancy",
+        "department of accounting and auditing"
+      ]
+    },
+    {
+      "code": "Q-029",
+      "name": "B Consumer Science: Extension & Rural Development",
+      "faculty": "fsae",
+      "faculty_name": "Faculty of Science, Agriculture and Engineering",
+      "department": "Consumer Sciences",
+      "department_code": "CON",
+      "duration_years": 4,
+      "min_aps": 28,
+      "admission_requirements": "NSC Degree endorsement with English and Life Orientation level 4 and Life Sciences or Agricultural Sciences level 4",
+      "required_subjects": {
+        "agricultural sciences": 4,
+        "life orientation": 4,
+        "life sciences": 4,
+        "english": 4
+      },
+      "recommended_subjects": [],
+      "interests": [],
+      "keywords": [
+        "b consumer science: extension & rural development",
+        "b consumer science extension rural development",
+        "consumer sciences"
+      ]
+    },
+    {
+      "code": "Q-030",
+      "name": "B Consumer Science: Hospitality & Tourism",
+      "faculty": "fsae",
+      "faculty_name": "Faculty of Science, Agriculture and Engineering",
+      "department": "Consumer Sciences",
+      "department_code": "CON",
+      "duration_years": 3,
+      "min_aps": 28,
+      "admission_requirements": "NSC Degree endorsement with English and Life Orientation level 4",
+      "required_subjects": {
+        "life orientation": 4,
+        "english": 4
+      },
+      "recommended_subjects": [],
+      "interests": [],
+      "keywords": [
+        "b consumer science: hospitality & tourism",
+        "b consumer science hospitality tourism",
+        "consumer sciences"
+      ]
+    },
+    {
+      "code": "Q-031",
+      "name": "B Eng Electrical Engineering",
+      "faculty": "fsae",
+      "faculty_name": "Faculty of Science, Agriculture and Engineering",
+      "department": "Engineering",
+      "department_code": "ENG",
+      "duration_years": 4,
+      "min_aps": 30,
+      "admission_requirements": "NSC Degree endorsement with English level 4, Mathematics level 5 and Physical Sciences level 5",
+      "required_subjects": {
+        "physical sciences": 5,
+        "mathematics": 5,
+        "english": 4
+      },
+      "recommended_subjects": [],
+      "interests": [
+        "technology",
+        "problem solving",
+        "mathematics"
+      ],
+      "keywords": [
+        "b eng electrical engineering",
+        "engineering",
+        "engineer"
+      ]
+    },
+    {
+      "code": "Q-032",
+      "name": "B Eng Electrical Engineering and Computer Engineering",
+      "faculty": "fsae",
+      "faculty_name": "Faculty of Science, Agriculture and Engineering",
+      "department": "Engineering",
+      "department_code": "ENG",
+      "duration_years": 4,
+      "min_aps": 30,
+      "admission_requirements": "NSC Degree endorsement with English level 4, Mathematics level 5 and Physical Sciences level 5",
+      "required_subjects": {
+        "physical sciences": 5,
+        "mathematics": 5,
+        "english": 4
+      },
+      "recommended_subjects": [],
+      "interests": [
+        "technology",
+        "problem solving",
+        "mathematics"
+      ],
+      "keywords": [
+        "b eng electrical engineering and computer engineering",
+        "engineering",
+        "engineer"
+      ]
+    },
+    {
+      "code": "Q-033",
+      "name": "B Eng Mechanical Engineering",
+      "faculty": "fsae",
+      "faculty_name": "Faculty of Science, Agriculture and Engineering",
+      "department": "Engineering",
+      "department_code": "ENG",
+      "duration_years": 4,
+      "min_aps": 30,
+      "admission_requirements": "NSC Degree endorsement with English level 4, Mathematics level 5 and Physical Sciences level 5",
+      "required_subjects": {
+        "physical sciences": 5,
+        "mathematics": 5,
+        "english": 4
+      },
+      "recommended_subjects": [],
+      "interests": [
+        "technology",
+        "problem solving",
+        "mathematics"
+      ],
+      "keywords": [
+        "b eng mechanical engineering",
+        "engineering",
+        "engineer"
+      ]
+    },
+    {
+      "code": "Q-034",
+      "name": "B Eng Mechatronic Engineering",
+      "faculty": "fsae",
+      "faculty_name": "Faculty of Science, Agriculture and Engineering",
+      "department": "Engineering",
+      "department_code": "ENG",
+      "duration_years": 4,
+      "min_aps": 30,
+      "admission_requirements": "NSC Degree endorsement with English level 4, Mathematics level 5 and Physical Sciences level 5",
+      "required_subjects": {
+        "physical sciences": 5,
+        "mathematics": 5,
+        "english": 4
+      },
+      "recommended_subjects": [],
+      "interests": [
+        "technology",
+        "problem solving",
+        "mathematics"
+      ],
+      "keywords": [
+        "b eng mechatronic engineering",
+        "engineering",
+        "engineer"
+      ]
+    },
+    {
+      "code": "BSC-NUR",
+      "name": "B Nursing Science",
+      "faculty": "fsae",
+      "faculty_name": "Faculty of Science, Agriculture and Engineering",
+      "department": "Nursing Science",
+      "department_code": "NUR",
+      "duration_years": 4,
+      "min_aps": 30,
+      "admission_requirements": "NSC Degree endorsement with English and Life Sciences level 4 and Mathematics level 3 or Mathematical Literacy level 4",
+      "required_subjects": {
+        "life sciences": 4,
+        "mathematics": 3,
+        "english": 4
+      },
+      "recommended_subjects": [],
+      "interests": [
+        "health",
+        "helping people",
+        "science"
+      ],
+      "keywords": [
+        "b nursing science",
+        "nursing science",
+        "nursing",
+        "nurse",
+        "nursing degree"
+      ]
+    },
+    {
+      "code": "Q-036",
+      "name": "B Sc Agric: Agronomy",
+      "faculty": "fsae",
+      "faculty_name": "Faculty of Science, Agriculture and Engineering",
+      "department": "Agriculture",
+      "department_code": "AGR",
+      "duration_years": 4,
+      "min_aps": 28,
+      "admission_requirements": "NSC Degree endorsement with English and Mathematics level 4, Physical Sciences level 3 and Life Sciences or Agricultural Sciences level 4",
+      "required_subjects": {
+        "agricultural sciences": 4,
+        "physical sciences": 3,
+        "life sciences": 4,
+        "mathematics": 4,
+        "english": 4
+      },
+      "recommended_subjects": [],
+      "interests": [],
+      "keywords": [
+        "b sc agric: agronomy",
+        "b sc agric agronomy",
+        "agriculture"
+      ]
+    },
+    {
+      "code": "Q-037",
+      "name": "B Sc Agric: Animal Science",
+      "faculty": "fsae",
+      "faculty_name": "Faculty of Science, Agriculture and Engineering",
+      "department": "Agriculture",
+      "department_code": "AGR",
+      "duration_years": 4,
+      "min_aps": 28,
+      "admission_requirements": "NSC Degree endorsement with English and Mathematics level 4, Physical Sciences level 3 and Life Sciences or Agricultural Sciences level 4",
+      "required_subjects": {
+        "agricultural sciences": 4,
+        "physical sciences": 3,
+        "life sciences": 4,
+        "mathematics": 4,
+        "english": 4
+      },
+      "recommended_subjects": [],
+      "interests": [],
+      "keywords": [
+        "b sc agric: animal science",
+        "b sc agric animal science",
+        "agriculture"
+      ]
+    },
+    {
+      "code": "Q-038",
+      "name": "B Sc Agricultural Economics: Agribusiness Management",
+      "faculty": "fsae",
+      "faculty_name": "Faculty of Science, Agriculture and Engineering",
+      "department": "Agriculture",
+      "department_code": "AGR",
+      "duration_years": 4,
+      "min_aps": 28,
+      "admission_requirements": "NSC Degree endorsement with English and Mathematics level 4, Physical Sciences level 3 and Life Sciences or Agricultural Sciences level 4",
+      "required_subjects": {
+        "agricultural sciences": 4,
+        "physical sciences": 3,
+        "life sciences": 4,
+        "mathematics": 4,
+        "english": 4
+      },
+      "recommended_subjects": [],
+      "interests": [
+        "business",
+        "accounting",
+        "mathematics"
+      ],
+      "keywords": [
+        "b sc agricultural economics: agribusiness management",
+        "b sc agricultural economics agribusiness management",
+        "agriculture"
+      ]
+    },
+    {
+      "code": "Q-039",
+      "name": "B Sc Applied Mathematics with Computer Sciences as Major 2",
+      "faculty": "fsae",
+      "faculty_name": "Faculty of Science, Agriculture and Engineering",
+      "department": "Computer Science",
+      "department_code": "CSC",
+      "duration_years": 3,
+      "min_aps": 28,
+      "admission_requirements": "NSC Degree endorsement with English level 4, Mathematics level 5 and Physical Sciences level 4",
+      "required_subjects": {
+        "physical sciences": 4,
+        "mathematics": 5,
+        "english": 4
+      },
+      "recommended_subjects": [],
+      "interests": [
+        "technology",
+        "problem solving",
+        "mathematics"
+      ],
+      "keywords": [
+        "b sc applied mathematics with computer sciences as major 2",
+        "computer science",
+        "computer",
+        "computing",
+        "programming",
+        "software"
+      ]
+    },
+    {
+      "code": "Q-040",
+      "name": "B Sc Applied Mathematics with Hydrology as Major 2",
+      "faculty": "fsae",
+      "faculty_name": "Faculty of Science, Agriculture and Engineering",
+      "department": "Hydrology",
+      "department_code": "HYD",
+      "duration_years": 3,
+      "min_aps": 28,
+      "admission_requirements": "NSC Degree endorsement with English level 4, Mathematics level 5 and Physical Sciences level 4",
+      "required_subjects": {
+        "physical sciences": 4,
+        "mathematics": 5,
+        "english": 4
+      },
+      "recommended_subjects": [],
+      "interests": [],
+      "keywords": [
+        "b sc applied mathematics with hydrology as major 2",
+        "hydrology"
+      ]
+    },
+    {
+      "code": "Q-041",
+      "name": "B Sc Applied Mathematics with Mathematics as Major 2",
+      "faculty": "fsae",
+      "faculty_name": "Faculty of Science, Agriculture and Engineering",
+      "department": "Mathematical Sciences",
+      "department_code": "MAT",
+      "duration_years": 3,
+      "min_aps": 28,
+      "admission_requirements": "NSC Degree endorsement with English level 4, Mathematics level 5 and Physical Sciences level 4",
+      "required_subjects": {
+        "physical sciences": 4,
+        "mathematics": 5,
+        "english": 4
+      },
+      "recommended_subjects": [],
+      "interests": [],
+      "keywords": [
+        "b sc applied mathematics with mathematics as major 2",
+        "mathematical sciences"
+      ]
+    },
+    {
+      "code": "Q-042",
+      "name": "B Sc Applied Mathematics with Physics as Major 2",
+      "faculty": "fsae",
+      "faculty_name": "Faculty of Science, Agriculture and Engineering",
+      "department": "Physics",
+      "department_code": "PHY",
+      "duration_years": 3,
+      "min_aps": 28,
+      "admission_requirements": "NSC Degree endorsement with English level 4, Mathematics level 5 and Physical Sciences level 4",
+      "required_subjects": {
+        "physical sciences": 4,
+        "mathematics": 5,
+        "english": 4
+      },
+      "recommended_subjects": [],
+      "interests": [],
+      "keywords": [
+        "b sc applied mathematics with physics as major 2",
+        "physics"
+      ]
+    },
+    {
+      "code": "Q-043",
+      "name": "B Sc Applied Mathematics with Statistics as Major 2",
+      "faculty": "fsae",
+      "faculty_name": "Faculty of Science, Agriculture and Engineering",
+      "department": "Mathematical Sciences",
+      "department_code": "MAT",
+      "duration_years": 3,
+      "min_aps": 28,
+      "admission_requirements": "NSC Degree endorsement with English level 4, Mathematics level 5 and Physical Sciences level 4",
+      "required_subjects": {
+        "physical sciences": 4,
+        "mathematics": 5,
+        "english": 4
+      },
+      "recommended_subjects": [],
+      "interests": [],
+      "keywords": [
+        "b sc applied mathematics with statistics as major 2",
+        "mathematical sciences"
+      ]
+    },
+    {
+      "code": "Q-044",
+      "name": "B Sc Augmented: Life Sciences",
+      "faculty": "fsae",
+      "faculty_name": "Faculty of Science, Agriculture and Engineering",
+      "department": "Science Access (Foundation Programme)",
+      "department_code": "SAF",
+      "duration_years": 4,
+      "min_aps": 28,
+      "admission_requirements": "NSC Degree endorsement with English level 3, Mathematics and Physical Sciences level 3, and Life Sciences or Agricultural Sciences level 3",
+      "required_subjects": {
+        "agricultural sciences": 3,
+        "physical sciences": 3,
+        "life sciences": 3,
+        "mathematics": 3,
+        "english": 3
+      },
+      "recommended_subjects": [],
+      "interests": [],
+      "keywords": [
+        "b sc augmented: life sciences",
+        "b sc augmented life sciences",
+        "science access (foundation programme)"
+      ]
+    },
+    {
+      "code": "Q-045",
+      "name": "B Sc Augmented: Physical Sciences",
+      "faculty": "fsae",
+      "faculty_name": "Faculty of Science, Agriculture and Engineering",
+      "department": "Science Access (Foundation Programme)",
+      "department_code": "SAF",
+      "duration_years": 4,
+      "min_aps": 28,
+      "admission_requirements": "NSC Degree endorsement with English level 3, Mathematics and Physical Sciences level 3",
+      "required_subjects": {
+        "physical sciences": 3,
+        "mathematics": 3,
+        "english": 3
+      },
+      "recommended_subjects": [],
+      "interests": [],
+      "keywords": [
+        "b sc augmented: physical sciences",
+        "b sc augmented physical sciences",
+        "science access (foundation programme)"
+      ]
+    },
+    {
+      "code": "Q-046",
+      "name": "B Sc Biochemistry with Botany as Major 2",
+      "faculty": "fsae",
+      "faculty_name": "Faculty of Science, Agriculture and Engineering",
+      "department": "Biochemistry and Microbiology",
+      "department_code": "BCM",
+      "duration_years": 3,
+      "min_aps": 28,
+      "admission_requirements": "NSC Degree endorsement with English and Mathematics level 4, Physical Sciences level 3, and Life Sciences or Agricultural Sciences level 4",
+      "required_subjects": {
+        "agricultural sciences": 4,
+        "physical sciences": 3,
+        "life sciences": 4,
+        "mathematics": 4,
+        "english": 4
+      },
+      "recommended_subjects": [],
+      "interests": [],
+      "keywords": [
+        "b sc biochemistry with botany as major 2",
+        "biochemistry and microbiology"
+      ]
+    },
+    {
+      "code": "Q-047",
+      "name": "B Sc Biochemistry with Chemistry as Major 2",
+      "faculty": "fsae",
+      "faculty_name": "Faculty of Science, Agriculture and Engineering",
+      "department": "Biochemistry and Microbiology",
+      "department_code": "BCM",
+      "duration_years": 3,
+      "min_aps": 28,
+      "admission_requirements": "NSC Degree endorsement with English HL/FAL level 4, Mathematics level 5, Physical Sciences level 4, and Life Sciences or Agricultural Sciences level 4",
+      "required_subjects": {
+        "agricultural sciences": 4,
+        "physical sciences": 4,
+        "life sciences": 4,
+        "mathematics": 5,
+        "english": 4
+      },
+      "recommended_subjects": [],
+      "interests": [],
+      "keywords": [
+        "b sc biochemistry with chemistry as major 2",
+        "biochemistry and microbiology"
+      ]
+    },
+    {
+      "code": "Q-048",
+      "name": "B Sc Biochemistry with Human Movement Science as Major 2",
+      "faculty": "fsae",
+      "faculty_name": "Faculty of Science, Agriculture and Engineering",
+      "department": "Biochemistry and Microbiology",
+      "department_code": "BCM",
+      "duration_years": 3,
+      "min_aps": 28,
+      "admission_requirements": "NSC Degree endorsement with English, Mathematics and Physical Sciences level 4, and Life Sciences or Agricultural Sciences level 4",
+      "required_subjects": {
+        "agricultural sciences": 4,
+        "physical sciences": 4,
+        "life sciences": 4,
+        "mathematics": 4
+      },
+      "recommended_subjects": [],
+      "interests": [],
+      "keywords": [
+        "b sc biochemistry with human movement science as major 2",
+        "biochemistry and microbiology"
+      ]
+    },
+    {
+      "code": "Q-049",
+      "name": "B Sc Biochemistry with Microbiology as Major 2",
+      "faculty": "fsae",
+      "faculty_name": "Faculty of Science, Agriculture and Engineering",
+      "department": "Biochemistry and Microbiology",
+      "department_code": "BCM",
+      "duration_years": 3,
+      "min_aps": 28,
+      "admission_requirements": "NSC Degree endorsement with English and Mathematics level 4, Physical Sciences level 3, and Life Sciences or Agricultural Sciences level 4",
+      "required_subjects": {
+        "agricultural sciences": 4,
+        "physical sciences": 3,
+        "life sciences": 4,
+        "mathematics": 4,
+        "english": 4
+      },
+      "recommended_subjects": [],
+      "interests": [],
+      "keywords": [
+        "b sc biochemistry with microbiology as major 2",
+        "biochemistry and microbiology"
+      ]
+    },
+    {
+      "code": "Q-050",
+      "name": "B Sc Biochemistry with Zoology as Major 2",
+      "faculty": "fsae",
+      "faculty_name": "Faculty of Science, Agriculture and Engineering",
+      "department": "Biochemistry and Microbiology",
+      "department_code": "BCM",
+      "duration_years": 3,
+      "min_aps": 28,
+      "admission_requirements": "NSC Degree endorsement with English and Mathematics level 4, Physical Sciences level 3, and Life Sciences or Agricultural Sciences level 4",
+      "required_subjects": {
+        "agricultural sciences": 4,
+        "physical sciences": 3,
+        "life sciences": 4,
+        "mathematics": 4,
+        "english": 4
+      },
+      "recommended_subjects": [],
+      "interests": [],
+      "keywords": [
+        "b sc biochemistry with zoology as major 2",
+        "biochemistry and microbiology"
+      ]
+    },
+    {
+      "code": "Q-051",
+      "name": "B Sc Botany with Geography as Major 2",
+      "faculty": "fsae",
+      "faculty_name": "Faculty of Science, Agriculture and Engineering",
+      "department": "Botany",
+      "department_code": "BOT",
+      "duration_years": 3,
+      "min_aps": 28,
+      "admission_requirements": "NSC Degree endorsement with English and Mathematics level 4, Physical Sciences level 3, Geography level 4, and Life Sciences or Agricultural Sciences level 4",
+      "required_subjects": {
+        "agricultural sciences": 4,
+        "physical sciences": 3,
+        "life sciences": 4,
+        "mathematics": 4,
+        "geography": 4,
+        "english": 4
+      },
+      "recommended_subjects": [],
+      "interests": [],
+      "keywords": [
+        "b sc botany with geography as major 2",
+        "botany"
+      ]
+    },
+    {
+      "code": "Q-052",
+      "name": "B Sc Botany with Hydrology as Major 2",
+      "faculty": "fsae",
+      "faculty_name": "Faculty of Science, Agriculture and Engineering",
+      "department": "Botany",
+      "department_code": "BOT",
+      "duration_years": 3,
+      "min_aps": 28,
+      "admission_requirements": "NSC Degree endorsement with English, Mathematics and Physical Sciences level 4, and Life Sciences or Agricultural Sciences level 4",
+      "required_subjects": {
+        "agricultural sciences": 4,
+        "physical sciences": 4,
+        "life sciences": 4,
+        "mathematics": 4
+      },
+      "recommended_subjects": [],
+      "interests": [],
+      "keywords": [
+        "b sc botany with hydrology as major 2",
+        "botany"
+      ]
+    },
+    {
+      "code": "Q-053",
+      "name": "B Sc Botany with Microbiology as Major 2",
+      "faculty": "fsae",
+      "faculty_name": "Faculty of Science, Agriculture and Engineering",
+      "department": "Botany",
+      "department_code": "BOT",
+      "duration_years": 3,
+      "min_aps": 28,
+      "admission_requirements": "NSC Degree endorsement with English and Mathematics level 4, Physical Sciences level 3, and Life Sciences or Agricultural Sciences level 4",
+      "required_subjects": {
+        "agricultural sciences": 4,
+        "physical sciences": 3,
+        "life sciences": 4,
+        "mathematics": 4,
+        "english": 4
+      },
+      "recommended_subjects": [],
+      "interests": [],
+      "keywords": [
+        "b sc botany with microbiology as major 2",
+        "botany"
+      ]
+    },
+    {
+      "code": "Q-054",
+      "name": "B Sc Botany with Zoology as Major 2",
+      "faculty": "fsae",
+      "faculty_name": "Faculty of Science, Agriculture and Engineering",
+      "department": "Botany",
+      "department_code": "BOT",
+      "duration_years": 3,
+      "min_aps": 28,
+      "admission_requirements": "NSC Degree endorsement with English and Mathematics level 4, Physical Sciences level 3, and Life Sciences or Agricultural Sciences level 4",
+      "required_subjects": {
+        "agricultural sciences": 4,
+        "physical sciences": 3,
+        "life sciences": 4,
+        "mathematics": 4,
+        "english": 4
+      },
+      "recommended_subjects": [],
+      "interests": [],
+      "keywords": [
+        "b sc botany with zoology as major 2",
+        "botany"
+      ]
+    },
+    {
+      "code": "Q-055",
+      "name": "B Sc Chemistry with Computer Science as Major 2",
+      "faculty": "fsae",
+      "faculty_name": "Faculty of Science, Agriculture and Engineering",
+      "department": "Chemistry",
+      "department_code": "CHE",
+      "duration_years": 3,
+      "min_aps": 28,
+      "admission_requirements": "NSC Degree endorsement with English level 4, Mathematics level 5 and Physical Sciences level 4",
+      "required_subjects": {
+        "physical sciences": 4,
+        "mathematics": 5,
+        "english": 4
+      },
+      "recommended_subjects": [],
+      "interests": [
+        "technology",
+        "problem solving",
+        "mathematics"
+      ],
+      "keywords": [
+        "b sc chemistry with computer science as major 2",
+        "chemistry",
+        "computer science",
+        "computer",
+        "computing",
+        "programming",
+        "software"
+      ]
+    },
+    {
+      "code": "Q-056",
+      "name": "B Sc Chemistry with Hydrology as Major 2",
+      "faculty": "fsae",
+      "faculty_name": "Faculty of Science, Agriculture and Engineering",
+      "department": "Chemistry",
+      "department_code": "CHE",
+      "duration_years": 3,
+      "min_aps": 28,
+      "admission_requirements": "NSC Degree endorsement with English level 4, Mathematics level 5 and Physical Sciences level 4",
+      "required_subjects": {
+        "physical sciences": 4,
+        "mathematics": 5,
+        "english": 4
+      },
+      "recommended_subjects": [],
+      "interests": [],
+      "keywords": [
+        "b sc chemistry with hydrology as major 2",
+        "chemistry"
+      ]
+    },
+    {
+      "code": "Q-057",
+      "name": "B Sc Chemistry with Mathematics as Major 2",
+      "faculty": "fsae",
+      "faculty_name": "Faculty of Science, Agriculture and Engineering",
+      "department": "Chemistry",
+      "department_code": "CHE",
+      "duration_years": 3,
+      "min_aps": 28,
+      "admission_requirements": "NSC Degree endorsement with English level 4, Mathematics level 5 and Physical Sciences level 4",
+      "required_subjects": {
+        "physical sciences": 4,
+        "mathematics": 5,
+        "english": 4
+      },
+      "recommended_subjects": [],
+      "interests": [],
+      "keywords": [
+        "b sc chemistry with mathematics as major 2",
+        "chemistry"
+      ]
+    },
+    {
+      "code": "Q-058",
+      "name": "B Sc Chemistry with Physics as Major 2",
+      "faculty": "fsae",
+      "faculty_name": "Faculty of Science, Agriculture and Engineering",
+      "department": "Chemistry",
+      "department_code": "CHE",
+      "duration_years": 3,
+      "min_aps": 28,
+      "admission_requirements": "NSC Degree endorsement with English level 4, Mathematics level 5 and Physical Sciences level 4",
+      "required_subjects": {
+        "physical sciences": 4,
+        "mathematics": 5,
+        "english": 4
+      },
+      "recommended_subjects": [],
+      "interests": [],
+      "keywords": [
+        "b sc chemistry with physics as major 2",
+        "chemistry"
+      ]
+    },
+    {
+      "code": "Q-059",
+      "name": "B Sc Chemistry with Zoology as Major 2",
+      "faculty": "fsae",
+      "faculty_name": "Faculty of Science, Agriculture and Engineering",
+      "department": "Chemistry",
+      "department_code": "CHE",
+      "duration_years": 3,
+      "min_aps": 28,
+      "admission_requirements": "NSC Degree endorsement with English HL/FAL level 4, Mathematics level 5, Physical Sciences level 4, and Life Sciences or Agricultural Sciences level 4",
+      "required_subjects": {
+        "agricultural sciences": 4,
+        "physical sciences": 4,
+        "life sciences": 4,
+        "mathematics": 5,
+        "english": 4
+      },
+      "recommended_subjects": [],
+      "interests": [],
+      "keywords": [
+        "b sc chemistry with zoology as major 2",
+        "chemistry"
+      ]
+    },
+    {
+      "code": "BSC-CS",
+      "name": "B Sc Computer Science with Hydrology as Major 2",
+      "faculty": "fsae",
+      "faculty_name": "Faculty of Science, Agriculture and Engineering",
+      "department": "Computer Science",
+      "department_code": "CSC",
+      "duration_years": 3,
+      "min_aps": 28,
+      "admission_requirements": "NSC Degree endorsement with English level 4, Mathematics level 5 and Physical Sciences level 4",
+      "required_subjects": {
+        "physical sciences": 4,
+        "mathematics": 5,
+        "english": 4
+      },
+      "recommended_subjects": [],
+      "interests": [
+        "technology",
+        "problem solving",
+        "mathematics"
+      ],
+      "keywords": [
+        "b sc computer science with hydrology as major 2",
+        "computer science",
+        "computer",
+        "computing",
+        "programming",
+        "software"
+      ]
+    },
+    {
+      "code": "Q-061",
+      "name": "B Sc Computer Science with Mathematics as Major 2",
+      "faculty": "fsae",
+      "faculty_name": "Faculty of Science, Agriculture and Engineering",
+      "department": "Computer Science",
+      "department_code": "CSC",
+      "duration_years": 3,
+      "min_aps": 28,
+      "admission_requirements": "NSC Degree endorsement with English level 4, Mathematics level 5 and Physical Sciences level 4",
+      "required_subjects": {
+        "physical sciences": 4,
+        "mathematics": 5,
+        "english": 4
+      },
+      "recommended_subjects": [],
+      "interests": [
+        "technology",
+        "problem solving",
+        "mathematics"
+      ],
+      "keywords": [
+        "b sc computer science with mathematics as major 2",
+        "computer science",
+        "computer",
+        "computing",
+        "programming",
+        "software"
+      ]
+    },
+    {
+      "code": "Q-062",
+      "name": "B Sc Computer Science with Physics as Major 2",
+      "faculty": "fsae",
+      "faculty_name": "Faculty of Science, Agriculture and Engineering",
+      "department": "Computer Science",
+      "department_code": "CSC",
+      "duration_years": 3,
+      "min_aps": 28,
+      "admission_requirements": "NSC Degree endorsement with English level 4, Mathematics level 5 and Physical Sciences level 4",
+      "required_subjects": {
+        "physical sciences": 4,
+        "mathematics": 5,
+        "english": 4
+      },
+      "recommended_subjects": [],
+      "interests": [
+        "technology",
+        "problem solving",
+        "mathematics"
+      ],
+      "keywords": [
+        "b sc computer science with physics as major 2",
+        "computer science",
+        "computer",
+        "computing",
+        "programming",
+        "software"
+      ]
+    },
+    {
+      "code": "Q-063",
+      "name": "B Sc Computer Science with Statistics as Major 2",
+      "faculty": "fsae",
+      "faculty_name": "Faculty of Science, Agriculture and Engineering",
+      "department": "Computer Science",
+      "department_code": "CSC",
+      "duration_years": 3,
+      "min_aps": 28,
+      "admission_requirements": "NSC Degree endorsement with English level 4, Mathematics level 5 and Physical Sciences level 4",
+      "required_subjects": {
+        "physical sciences": 4,
+        "mathematics": 5,
+        "english": 4
+      },
+      "recommended_subjects": [],
+      "interests": [
+        "technology",
+        "problem solving",
+        "mathematics"
+      ],
+      "keywords": [
+        "b sc computer science with statistics as major 2",
+        "computer science",
+        "computer",
+        "computing",
+        "programming",
+        "software"
+      ]
+    },
+    {
+      "code": "Q-064",
+      "name": "B Sc Geography with Hydrology as Major 2",
+      "faculty": "fsae",
+      "faculty_name": "Faculty of Science, Agriculture and Engineering",
+      "department": "Geography and Environmental Studies",
+      "department_code": "GES",
+      "duration_years": 3,
+      "min_aps": 28,
+      "admission_requirements": "NSC Degree endorsement with English, Mathematics, Physical Sciences and Geography level 4",
+      "required_subjects": {
+        "physical sciences": 4,
+        "mathematics": 4,
+        "geography": 4
+      },
+      "recommended_subjects": [],
+      "interests": [],
+      "keywords": [
+        "b sc geography with hydrology as major 2",
+        "geography and environmental studies"
+      ]
+    },
+    {
+      "code": "Q-065",
+      "name": "B Sc Geography with Physics as Major 2",
+      "faculty": "fsae",
+      "faculty_name": "Faculty of Science, Agriculture and Engineering",
+      "department": "Geography and Environmental Studies",
+      "department_code": "GES",
+      "duration_years": 3,
+      "min_aps": 28,
+      "admission_requirements": "NSC Degree endorsement with English level 4, Mathematics level 5, and Physical Sciences and Geography level 4",
+      "required_subjects": {
+        "physical sciences": 4,
+        "mathematics": 5,
+        "geography": 4,
+        "english": 4
+      },
+      "recommended_subjects": [],
+      "interests": [],
+      "keywords": [
+        "b sc geography with physics as major 2",
+        "geography and environmental studies"
+      ]
+    },
+    {
+      "code": "Q-066",
+      "name": "B Sc Geography with Statistics as Major 2",
+      "faculty": "fsae",
+      "faculty_name": "Faculty of Science, Agriculture and Engineering",
+      "department": "Geography and Environmental Studies",
+      "department_code": "GES",
+      "duration_years": 3,
+      "min_aps": 28,
+      "admission_requirements": "NSC Degree endorsement with English level 4, Mathematics level 5, and Physical Sciences and Geography level 4",
+      "required_subjects": {
+        "physical sciences": 4,
+        "mathematics": 5,
+        "geography": 4,
+        "english": 4
+      },
+      "recommended_subjects": [],
+      "interests": [],
+      "keywords": [
+        "b sc geography with statistics as major 2",
+        "geography and environmental studies"
+      ]
+    },
+    {
+      "code": "Q-067",
+      "name": "B Sc Geography with Zoology as Major 2",
+      "faculty": "fsae",
+      "faculty_name": "Faculty of Science, Agriculture and Engineering",
+      "department": "Geography and Environmental Studies",
+      "department_code": "GES",
+      "duration_years": 3,
+      "min_aps": 28,
+      "admission_requirements": "NSC Degree endorsement with English and Mathematics level 4, Physical Sciences level 3, Geography level 4, and Life Sciences or Agricultural Sciences level 4",
+      "required_subjects": {
+        "agricultural sciences": 4,
+        "physical sciences": 3,
+        "life sciences": 4,
+        "mathematics": 4,
+        "geography": 4,
+        "english": 4
+      },
+      "recommended_subjects": [],
+      "interests": [],
+      "keywords": [
+        "b sc geography with zoology as major 2",
+        "geography and environmental studies"
+      ]
+    },
+    {
+      "code": "Q-068",
+      "name": "B Sc Human Movement Science with Physics as Major 2",
+      "faculty": "fsae",
+      "faculty_name": "Faculty of Science, Agriculture and Engineering",
+      "department": "Human Movement Science",
+      "department_code": "HMS",
+      "duration_years": 3,
+      "min_aps": 28,
+      "admission_requirements": "NSC Degree endorsement with English HL/FAL level 4, Mathematics level 5, Physical Sciences level 4, and Life Sciences or Agricultural Sciences level 4",
+      "required_subjects": {
+        "agricultural sciences": 4,
+        "physical sciences": 4,
+        "life sciences": 4,
+        "mathematics": 5,
+        "english": 4
+      },
+      "recommended_subjects": [],
+      "interests": [],
+      "keywords": [
+        "b sc human movement science with physics as major 2",
+        "human movement science"
+      ]
+    },
+    {
+      "code": "Q-069",
+      "name": "B Sc Human Movement Science with Zoology as Major 2",
+      "faculty": "fsae",
+      "faculty_name": "Faculty of Science, Agriculture and Engineering",
+      "department": "Human Movement Science",
+      "department_code": "HMS",
+      "duration_years": 3,
+      "min_aps": 28,
+      "admission_requirements": "NSC Degree endorsement with English, Mathematics and Physical Sciences level 4, and Life Sciences or Agricultural Sciences level 4",
+      "required_subjects": {
+        "agricultural sciences": 4,
+        "physical sciences": 4,
+        "life sciences": 4,
+        "mathematics": 4
+      },
+      "recommended_subjects": [],
+      "interests": [],
+      "keywords": [
+        "b sc human movement science with zoology as major 2",
+        "human movement science"
+      ]
+    },
+    {
+      "code": "Q-070",
+      "name": "B Sc Hydrology with Microbiology as Major 2",
+      "faculty": "fsae",
+      "faculty_name": "Faculty of Science, Agriculture and Engineering",
+      "department": "Hydrology",
+      "department_code": "HYD",
+      "duration_years": 3,
+      "min_aps": 28,
+      "admission_requirements": "NSC Degree endorsement with English, Mathematics and Physical Sciences level 4, and Life Sciences or Agricultural Sciences level 4",
+      "required_subjects": {
+        "agricultural sciences": 4,
+        "physical sciences": 4,
+        "life sciences": 4,
+        "mathematics": 4
+      },
+      "recommended_subjects": [],
+      "interests": [],
+      "keywords": [
+        "b sc hydrology with microbiology as major 2",
+        "hydrology"
+      ]
+    },
+    {
+      "code": "Q-071",
+      "name": "B Sc Hydrology with Physics as Major 2",
+      "faculty": "fsae",
+      "faculty_name": "Faculty of Science, Agriculture and Engineering",
+      "department": "Hydrology",
+      "department_code": "HYD",
+      "duration_years": 3,
+      "min_aps": 28,
+      "admission_requirements": "NSC Degree endorsement with English level 4, Mathematics level 5 and Physical Sciences level 4",
+      "required_subjects": {
+        "physical sciences": 4,
+        "mathematics": 5,
+        "english": 4
+      },
+      "recommended_subjects": [],
+      "interests": [],
+      "keywords": [
+        "b sc hydrology with physics as major 2",
+        "hydrology"
+      ]
+    },
+    {
+      "code": "Q-072",
+      "name": "B Sc Hydrology with Statistics as Major 2",
+      "faculty": "fsae",
+      "faculty_name": "Faculty of Science, Agriculture and Engineering",
+      "department": "Hydrology",
+      "department_code": "HYD",
+      "duration_years": 3,
+      "min_aps": 28,
+      "admission_requirements": "NSC Degree endorsement with English level 4, Mathematics level 5 and Physical Sciences level 4",
+      "required_subjects": {
+        "physical sciences": 4,
+        "mathematics": 5,
+        "english": 4
+      },
+      "recommended_subjects": [],
+      "interests": [],
+      "keywords": [
+        "b sc hydrology with statistics as major 2",
+        "hydrology"
+      ]
+    },
+    {
+      "code": "Q-073",
+      "name": "B Sc Hydrology with Zoology as Major 2",
+      "faculty": "fsae",
+      "faculty_name": "Faculty of Science, Agriculture and Engineering",
+      "department": "Hydrology",
+      "department_code": "HYD",
+      "duration_years": 3,
+      "min_aps": 28,
+      "admission_requirements": "NSC Degree endorsement with English, Mathematics and Physical Sciences level 4, and Life Sciences or Agricultural Sciences level 4",
+      "required_subjects": {
+        "agricultural sciences": 4,
+        "physical sciences": 4,
+        "life sciences": 4,
+        "mathematics": 4
+      },
+      "recommended_subjects": [],
+      "interests": [],
+      "keywords": [
+        "b sc hydrology with zoology as major 2",
+        "hydrology"
+      ]
+    },
+    {
+      "code": "Q-074",
+      "name": "B Sc Mathematics with Physics as Major 2",
+      "faculty": "fsae",
+      "faculty_name": "Faculty of Science, Agriculture and Engineering",
+      "department": "Mathematical Sciences",
+      "department_code": "MAT",
+      "duration_years": 3,
+      "min_aps": 28,
+      "admission_requirements": "NSC Degree endorsement with English level 4, Mathematics level 5 and Physical Sciences level 4",
+      "required_subjects": {
+        "physical sciences": 4,
+        "mathematics": 5,
+        "english": 4
+      },
+      "recommended_subjects": [],
+      "interests": [],
+      "keywords": [
+        "b sc mathematics with physics as major 2",
+        "mathematical sciences"
+      ]
+    },
+    {
+      "code": "Q-075",
+      "name": "B Sc Mathematics with Statistics as Major 2",
+      "faculty": "fsae",
+      "faculty_name": "Faculty of Science, Agriculture and Engineering",
+      "department": "Mathematical Sciences",
+      "department_code": "MAT",
+      "duration_years": 3,
+      "min_aps": 28,
+      "admission_requirements": "NSC Degree endorsement with English level 4, Mathematics level 5 and Physical Sciences level 4",
+      "required_subjects": {
+        "physical sciences": 4,
+        "mathematics": 5,
+        "english": 4
+      },
+      "recommended_subjects": [],
+      "interests": [],
+      "keywords": [
+        "b sc mathematics with statistics as major 2",
+        "mathematical sciences"
+      ]
+    },
+    {
+      "code": "Q-076",
+      "name": "B Sc Microbiology with Human Movement Science as Major 2",
+      "faculty": "fsae",
+      "faculty_name": "Faculty of Science, Agriculture and Engineering",
+      "department": "Biochemistry and Microbiology",
+      "department_code": "BCM",
+      "duration_years": 3,
+      "min_aps": 28,
+      "admission_requirements": "NSC Degree endorsement with English, Mathematics and Physical Sciences level 4, and Life Sciences or Agricultural Sciences level 4",
+      "required_subjects": {
+        "agricultural sciences": 4,
+        "physical sciences": 4,
+        "life sciences": 4,
+        "mathematics": 4
+      },
+      "recommended_subjects": [],
+      "interests": [],
+      "keywords": [
+        "b sc microbiology with human movement science as major 2",
+        "biochemistry and microbiology"
+      ]
+    },
+    {
+      "code": "Q-077",
+      "name": "B Sc Microbiology with Zoology as Major 2",
+      "faculty": "fsae",
+      "faculty_name": "Faculty of Science, Agriculture and Engineering",
+      "department": "Biochemistry and Microbiology",
+      "department_code": "BCM",
+      "duration_years": 3,
+      "min_aps": 28,
+      "admission_requirements": "NSC Degree endorsement with English and Mathematics level 4, Physical Sciences level 3, and Life Sciences or Agricultural Sciences level 4",
+      "required_subjects": {
+        "agricultural sciences": 4,
+        "physical sciences": 3,
+        "life sciences": 4,
+        "mathematics": 4,
+        "english": 4
+      },
+      "recommended_subjects": [],
+      "interests": [],
+      "keywords": [
+        "b sc microbiology with zoology as major 2",
+        "biochemistry and microbiology"
+      ]
+    },
+    {
+      "code": "Q-078",
+      "name": "B Sc4 Foundation",
+      "faculty": "fsae",
+      "faculty_name": "Faculty of Science, Agriculture and Engineering",
+      "department": "Science Access (Foundation Programme)",
+      "department_code": "SAF",
+      "duration_years": 4,
+      "min_aps": 26,
+      "admission_requirements": "NSC Degree endorsement with English level 3, Mathematics level 3, Physical Sciences level 2, and Agricultural Sciences or Life Sciences level 3",
+      "required_subjects": {
+        "agricultural sciences": 3,
+        "physical sciences": 2,
+        "life sciences": 3,
+        "mathematics": 3,
+        "english": 3
+      },
+      "recommended_subjects": [],
+      "interests": [],
+      "keywords": [
+        "b sc4 foundation",
+        "science access (foundation programme)"
+      ]
+    },
+    {
+      "code": "Q-079",
+      "name": "Dip Hospitality Management",
+      "faculty": "fsae",
+      "faculty_name": "Faculty of Science, Agriculture and Engineering",
+      "department": "Consumer Sciences",
+      "department_code": "CON",
+      "duration_years": 3,
+      "min_aps": 26,
+      "admission_requirements": "NSC Diploma endorsement with English level 4 and four 20-credit subjects excluding language at level 3",
+      "required_subjects": {
+        "english": 4
+      },
+      "recommended_subjects": [],
+      "interests": [],
+      "keywords": [
+        "dip hospitality management",
+        "consumer sciences"
+      ]
+    },
+    {
+      "code": "Q-080",
+      "name": "Dip Sport & Exercise Technology",
+      "faculty": "fsae",
+      "faculty_name": "Faculty of Science, Agriculture and Engineering",
+      "department": "Human Movement Science",
+      "department_code": "HMS",
+      "duration_years": 3,
+      "min_aps": 26,
+      "admission_requirements": "NSC Diploma endorsement with English HL level 4 or FAL level 3 and three subjects from the designated list at level 3",
+      "required_subjects": {
+        "english": 4
+      },
+      "recommended_subjects": [],
+      "interests": [],
+      "keywords": [
+        "dip sport & exercise technology",
+        "dip sport exercise technology",
+        "human movement science"
+      ]
+    },
+    {
+      "code": "BED-FP",
+      "name": "Bachelor of Education in Foundation Phase Teaching",
+      "faculty": "fed",
+      "faculty_name": "Faculty of Education",
+      "department": "Foundation Phase Education",
+      "department_code": "FPE",
+      "duration_years": 4,
+      "min_aps": 26,
+      "admission_requirements": "NSC Degree endorsement with IsiZulu HL level 4, English FAL level 4, and Mathematics level 3 or Mathematical Literacy level 4",
+      "required_subjects": {
+        "mathematics": 3,
+        "english": 4,
+        "isizulu": 4
+      },
+      "recommended_subjects": [],
+      "interests": [
+        "teaching",
+        "helping people"
+      ],
+      "keywords": [
+        "bachelor of education in foundation phase teaching",
+        "foundation phase education",
+        "education",
+        "teaching",
+        "teacher"
+      ]
+    },
+    {
+      "code": "Q-082",
+      "name": "Bachelor of Education in Intermediate Phase Teaching: Languages and Humanities",
+      "faculty": "fed",
+      "faculty_name": "Faculty of Education",
+      "department": "Intermediate Phase Education",
+      "department_code": "IPE",
+      "duration_years": 4,
+      "min_aps": 26,
+      "admission_requirements": "NSC Degree endorsement with IsiZulu level 4, English level 4, Geography level 4, and History level 4",
+      "required_subjects": {
+        "geography": 4,
+        "english": 4,
+        "isizulu": 4,
+        "history": 4
+      },
+      "recommended_subjects": [],
+      "interests": [
+        "teaching",
+        "helping people"
+      ],
+      "keywords": [
+        "bachelor of education in intermediate phase teaching: languages and humanities",
+        "bachelor of education in intermediate phase teaching languages and humanities",
+        "intermediate phase education",
+        "education",
+        "teaching",
+        "teacher"
+      ]
+    },
+    {
+      "code": "Q-083",
+      "name": "Bachelor of Education in Intermediate Phase Teaching: Languages, Maths, Natural Science & Technology",
+      "faculty": "fed",
+      "faculty_name": "Faculty of Education",
+      "department": "Intermediate Phase Education",
+      "department_code": "IPE",
+      "duration_years": 4,
+      "min_aps": 26,
+      "admission_requirements": "NSC Degree endorsement with IsiZulu FAL or HL level 4, English HL or FAL level 4, and Mathematics level 4 with Physical Sciences level 3, or Mathematics level 3 with Physical Sciences level 4",
+      "required_subjects": {
+        "physical sciences": 4,
+        "mathematics": 4,
+        "english": 4,
+        "isizulu": 4
+      },
+      "recommended_subjects": [],
+      "interests": [
+        "teaching",
+        "helping people"
+      ],
+      "keywords": [
+        "bachelor of education in intermediate phase teaching: languages, maths, natural science & technology",
+        "bachelor of education in intermediate phase teaching languages maths natural science technology",
+        "intermediate phase education",
+        "education",
+        "teaching",
+        "teacher"
+      ]
+    },
+    {
+      "code": "Q-084",
+      "name": "B A Environmental Planning & Development",
+      "faculty": "fhss",
+      "faculty_name": "Faculty of Humanities and Social Sciences",
+      "department": "Geography and Environmental Studies",
+      "department_code": "GES",
+      "duration_years": 3,
+      "min_aps": 28,
+      "admission_requirements": "NSC Degree endorsement with English level 4, Geography level 4 and four 20-credit subjects",
+      "required_subjects": {
+        "geography": 4,
+        "english": 4
+      },
+      "recommended_subjects": [],
+      "interests": [],
+      "keywords": [
+        "b a environmental planning & development",
+        "b a environmental planning development",
+        "geography and environmental studies"
+      ]
+    },
+    {
+      "code": "Q-085",
+      "name": "B A in Intercultural Communication",
+      "faculty": "fhss",
+      "faculty_name": "Faculty of Humanities and Social Sciences",
+      "department": "Communication Science",
+      "department_code": "COM",
+      "duration_years": 3,
+      "min_aps": 26,
+      "admission_requirements": "NSC Degree endorsement with English level 4 and five 20-credit subjects",
+      "required_subjects": {
+        "english": 4
+      },
+      "recommended_subjects": [],
+      "interests": [],
+      "keywords": [
+        "b a in intercultural communication",
+        "communication science"
+      ]
+    },
+    {
+      "code": "Q-086",
+      "name": "Diploma in Media Studies",
+      "faculty": "fhss",
+      "faculty_name": "Faculty of Humanities and Social Sciences",
+      "department": "Communication Science",
+      "department_code": "COM",
+      "duration_years": 3,
+      "min_aps": 24,
+      "admission_requirements": "NSC Diploma endorsement with English level 4 and five 20-credit subjects",
+      "required_subjects": {
+        "english": 4
+      },
+      "recommended_subjects": [],
+      "interests": [],
+      "keywords": [
+        "diploma in media studies",
+        "communication science"
+      ]
+    },
+    {
+      "code": "Q-087",
+      "name": "B A Correctional Studies",
+      "faculty": "fhss",
+      "faculty_name": "Faculty of Humanities and Social Sciences",
+      "department": "Industrial Sociology",
+      "department_code": "INS",
+      "duration_years": 3,
+      "min_aps": 28,
+      "admission_requirements": "NSC Degree endorsement with English level 5 and five 20-credit subjects",
+      "required_subjects": {
+        "english": 5
+      },
+      "recommended_subjects": [],
+      "interests": [],
+      "keywords": [
+        "b a correctional studies",
+        "industrial sociology"
+      ]
+    },
+    {
+      "code": "Q-088",
+      "name": "B A Industrial Sociology",
+      "faculty": "fhss",
+      "faculty_name": "Faculty of Humanities and Social Sciences",
+      "department": "Industrial Sociology",
+      "department_code": "INS",
+      "duration_years": 3,
+      "min_aps": 26,
+      "admission_requirements": "NSC Degree endorsement with English level 4 and five 20-credit subjects",
+      "required_subjects": {
+        "english": 4
+      },
+      "recommended_subjects": [],
+      "interests": [],
+      "keywords": [
+        "b a industrial sociology",
+        "industrial sociology"
+      ]
+    },
+    {
+      "code": "Q-089",
+      "name": "B A (Anthropology & History)",
+      "faculty": "fhss",
+      "faculty_name": "Faculty of Humanities and Social Sciences",
+      "department": "Anthropology and Development Studies",
+      "department_code": "ADS",
+      "duration_years": 3,
+      "min_aps": 26,
+      "admission_requirements": "NSC Degree endorsement with English level 4 and five 20-credit subjects",
+      "required_subjects": {
+        "english": 4
+      },
+      "recommended_subjects": [],
+      "interests": [],
+      "keywords": [
+        "b a (anthropology & history)",
+        "b a anthropology history",
+        "anthropology and development studies"
+      ]
+    },
+    {
+      "code": "Q-090",
+      "name": "B A (Geography & History)",
+      "faculty": "fhss",
+      "faculty_name": "Faculty of Humanities and Social Sciences",
+      "department": "Geography and Environmental Studies",
+      "department_code": "GES",
+      "duration_years": 3,
+      "min_aps": 26,
+      "admission_requirements": "NSC Degree endorsement with English level 4 and five 20-credit subjects",
+      "required_subjects": {
+        "english": 4
+      },
+      "recommended_subjects": [],
+      "interests": [],
+      "keywords": [
+        "b a (geography & history)",
+        "b a geography history",
+        "geography and environmental studies"
+      ]
+    },
+    {
+      "code": "Q-091",
+      "name": "B A (Geography & Tourism)",
+      "faculty": "fhss",
+      "faculty_name": "Faculty of Humanities and Social Sciences",
+      "department": "Geography and Environmental Studies",
+      "department_code": "GES",
+      "duration_years": 3,
+      "min_aps": 26,
+      "admission_requirements": "NSC Degree endorsement with English level 4 and five 20-credit subjects",
+      "required_subjects": {
+        "english": 4
+      },
+      "recommended_subjects": [],
+      "interests": [],
+      "keywords": [
+        "b a (geography & tourism)",
+        "b a geography tourism",
+        "geography and environmental studies"
+      ]
+    },
+    {
+      "code": "Q-092",
+      "name": "B A (History & IsiZulu)",
+      "faculty": "fhss",
+      "faculty_name": "Faculty of Humanities and Social Sciences",
+      "department": "History",
+      "department_code": "HIS",
+      "duration_years": 3,
+      "min_aps": 26,
+      "admission_requirements": "NSC Degree endorsement with English level 4 and five 20-credit subjects",
+      "required_subjects": {
+        "english": 4
+      },
+      "recommended_subjects": [],
+      "interests": [],
+      "keywords": [
+        "b a (history & isizulu)",
+        "b a history isizulu",
+        "history"
+      ]
+    },
+    {
+      "code": "Q-093",
+      "name": "B A (Linguistics & English)",
+      "faculty": "fhss",
+      "faculty_name": "Faculty of Humanities and Social Sciences",
+      "department": "Linguistics and Literature",
+      "department_code": "LAL",
+      "duration_years": 3,
+      "min_aps": 26,
+      "admission_requirements": "NSC Degree endorsement with English level 4 and five 20-credit subjects",
+      "required_subjects": {
+        "english": 4
+      },
+      "recommended_subjects": [],
+      "interests": [],
+      "keywords": [
+        "b a (linguistics & english)",
+        "b a linguistics english",
+        "linguistics and literature"
+      ]
+    },
+    {
+      "code": "Q-094",
+      "name": "B A (Philosophy & Psychology)",
+      "faculty": "fhss",
+      "faculty_name": "Faculty of Humanities and Social Sciences",
+      "department": "Philosophy and Psychology",
+      "department_code": "PHP",
+      "duration_years": 3,
+      "min_aps": 26,
+      "admission_requirements": "NSC Degree endorsement with English level 4 and five 20-credit subjects",
+      "required_subjects": {
+        "english": 4
+      },
+      "recommended_subjects": [],
+      "interests": [
+        "helping people",
+        "social sciences"
+      ],
+      "keywords": [
+        "b a (philosophy & psychology)",
+        "b a philosophy psychology",
+        "philosophy and psychology"
+      ]
+    },
+    {
+      "code": "Q-095",
+      "name": "BA in Psychology",
+      "faculty": "fhss",
+      "faculty_name": "Faculty of Humanities and Social Sciences",
+      "department": "Philosophy and Psychology",
+      "department_code": "PHP",
+      "duration_years": 3,
+      "min_aps": 28,
+      "admission_requirements": "NSC Degree endorsement with English level 4, Social Sciences (Geography or History) level 4, and four 20-credit subjects",
+      "required_subjects": {
+        "geography": 4,
+        "english": 4,
+        "history": 4
+      },
+      "recommended_subjects": [],
+      "interests": [
+        "helping people",
+        "social sciences"
+      ],
+      "keywords": [
+        "ba in psychology",
+        "philosophy and psychology"
+      ]
+    },
+    {
+      "code": "Q-096",
+      "name": "BA in Drama, Theatre and Performance",
+      "faculty": "fhss",
+      "faculty_name": "Faculty of Humanities and Social Sciences",
+      "department": "Drama and Performance Studies",
+      "department_code": "DPS",
+      "duration_years": 3,
+      "min_aps": 26,
+      "admission_requirements": "NSC Degree endorsement with English level 4, Dramatic Art or Visual Art level 4, and four 20-credit subjects",
+      "required_subjects": {
+        "english": 4
+      },
+      "recommended_subjects": [],
+      "interests": [],
+      "keywords": [
+        "ba in drama, theatre and performance",
+        "ba in drama theatre and performance",
+        "drama and performance studies"
+      ]
+    },
+    {
+      "code": "Q-097",
+      "name": "Diploma in Public Relations Management",
+      "faculty": "fhss",
+      "faculty_name": "Faculty of Humanities and Social Sciences",
+      "department": "Communication Science",
+      "department_code": "COM",
+      "duration_years": 3,
+      "min_aps": 24,
+      "admission_requirements": "NSC Diploma endorsement with English level 4 and five 20-credit subjects",
+      "required_subjects": {
+        "english": 4
+      },
+      "recommended_subjects": [],
+      "interests": [],
+      "keywords": [
+        "diploma in public relations management",
+        "communication science"
+      ]
+    },
+    {
+      "code": "Q-098",
+      "name": "B A Development Studies",
+      "faculty": "fhss",
+      "faculty_name": "Faculty of Humanities and Social Sciences",
+      "department": "Anthropology and Development Studies",
+      "department_code": "ADS",
+      "duration_years": 3,
+      "min_aps": 26,
+      "admission_requirements": "NSC Degree endorsement with English level 4 and five 20-credit subjects",
+      "required_subjects": {
+        "english": 4
+      },
+      "recommended_subjects": [],
+      "interests": [],
+      "keywords": [
+        "b a development studies",
+        "anthropology and development studies"
+      ]
+    },
+    {
+      "code": "Q-099",
+      "name": "B A Information Science",
+      "faculty": "fhss",
+      "faculty_name": "Faculty of Humanities and Social Sciences",
+      "department": "Information Studies",
+      "department_code": "INF",
+      "duration_years": 3,
+      "min_aps": 26,
+      "admission_requirements": "NSC Degree endorsement with English level 4 and five 20-credit subjects",
+      "required_subjects": {
+        "english": 4
+      },
+      "recommended_subjects": [],
+      "interests": [],
+      "keywords": [
+        "b a information science",
+        "information studies"
+      ]
+    },
+    {
+      "code": "Q-100",
+      "name": "B Library & Information Science",
+      "faculty": "fhss",
+      "faculty_name": "Faculty of Humanities and Social Sciences",
+      "department": "Information Studies",
+      "department_code": "INF",
+      "duration_years": 4,
+      "min_aps": 26,
+      "admission_requirements": "NSC Degree endorsement with English level 4 and five 20-credit subjects",
+      "required_subjects": {
+        "english": 4
+      },
+      "recommended_subjects": [],
+      "interests": [],
+      "keywords": [
+        "b library & information science",
+        "b library information science",
+        "information studies"
+      ]
+    },
+    {
+      "code": "BA-SW",
+      "name": "B Social Work",
+      "faculty": "fhss",
+      "faculty_name": "Faculty of Humanities and Social Sciences",
+      "department": "Social Work",
+      "department_code": "SWK",
+      "duration_years": 4,
+      "min_aps": 28,
+      "admission_requirements": "NSC Degree endorsement with English HL level 4 or FAL level 5 and five 20-credit subjects",
+      "required_subjects": {
+        "english": 4
+      },
+      "recommended_subjects": [],
+      "interests": [
+        "helping people",
+        "social sciences"
+      ],
+      "keywords": [
+        "social work",
+        "social worker",
+        "social"
+      ]
+    },
+    {
+      "code": "Q-102",
+      "name": "B A Sociology",
+      "faculty": "fhss",
+      "faculty_name": "Faculty of Humanities and Social Sciences",
+      "department": "Sociology",
+      "department_code": "SOC",
+      "duration_years": 3,
+      "min_aps": 26,
+      "admission_requirements": "NSC Degree endorsement with English level 4 and five 20-credit subjects",
+      "required_subjects": {
+        "english": 4
+      },
+      "recommended_subjects": [],
+      "interests": [],
+      "keywords": [
+        "b a sociology",
+        "sociology"
+      ]
+    },
+    {
+      "code": "Q-103",
+      "name": "Bachelor of Social Sciences in Political and International Studies",
+      "faculty": "fhss",
+      "faculty_name": "Faculty of Humanities and Social Sciences",
+      "department": "Political and International Studies",
+      "department_code": "PIS",
+      "duration_years": 3,
+      "min_aps": 26,
+      "admission_requirements": "NSC Degree endorsement with English level 4, Geography level 4, History level 4, Economics or Mathematical Literacy level 4, and two 20-credit subjects",
+      "required_subjects": {
+        "mathematical literacy": 4,
+        "economics": 4,
+        "geography": 4,
+        "english": 4,
+        "history": 4
+      },
+      "recommended_subjects": [],
+      "interests": [
+        "helping people",
+        "social sciences"
+      ],
+      "keywords": [
+        "bachelor of social sciences in political and international studies",
+        "political and international studies"
+      ]
+    },
+    {
+      "code": "Q-104",
+      "name": "B Tourism Studies",
+      "faculty": "fhss",
+      "faculty_name": "Faculty of Humanities and Social Sciences",
+      "department": "Tourism Studies",
+      "department_code": "TOU",
+      "duration_years": 3,
+      "min_aps": 26,
+      "admission_requirements": "NSC Degree endorsement with English level 4, Tourism or Geography level 4, and four 20-credit subjects",
+      "required_subjects": {
+        "geography": 4,
+        "english": 4,
+        "tourism": 4
+      },
+      "recommended_subjects": [],
+      "interests": [],
+      "keywords": [
+        "b tourism studies",
+        "tourism studies"
+      ]
+    },
+    {
+      "code": "Q-105",
+      "name": "Diploma in Tourism Management",
+      "faculty": "fhss",
+      "faculty_name": "Faculty of Humanities and Social Sciences",
+      "department": "Tourism Studies",
+      "department_code": "TOU",
+      "duration_years": 3,
+      "min_aps": 24,
+      "admission_requirements": "NSC Diploma endorsement with English level 4 and any five subjects including Mathematics or Mathematical Literacy, Tourism and/or Geography and/or Hospitality Studies, Business Studies and/or Accounting at a minimum level of 4",
+      "required_subjects": {
+        "english": 4
+      },
+      "recommended_subjects": [],
+      "interests": [],
+      "keywords": [
+        "diploma in tourism management",
+        "tourism studies"
+      ]
+    },
+    {
+      "code": "Q-106",
+      "name": "B Admin: Public Administration and Business Management",
+      "faculty": "fcal",
+      "faculty_name": "Faculty of Commerce, Administration and Law",
+      "department": "Department of Public Administration",
+      "department_code": "DPA",
+      "duration_years": 3,
+      "min_aps": 28,
+      "admission_requirements": "NSC Degree Endorsement with English level 4 and Mathematics level 3 or Mathematical Literacy level 4",
+      "required_subjects": {
+        "mathematics": 3,
+        "english": 4
+      },
+      "recommended_subjects": [],
+      "interests": [
+        "business",
+        "accounting",
+        "mathematics"
+      ],
+      "keywords": [
+        "b admin: public administration and business management",
+        "b admin public administration and business management",
+        "department of public administration"
+      ]
+    },
+    {
+      "code": "Q-107",
+      "name": "B Admin: Public Administration and Economics",
+      "faculty": "fcal",
+      "faculty_name": "Faculty of Commerce, Administration and Law",
+      "department": "Department of Public Administration",
+      "department_code": "DPA",
+      "duration_years": 3,
+      "min_aps": 28,
+      "admission_requirements": "NSC Degree Endorsement with English level 4 and Mathematics level 3 or Mathematical Literacy level 4",
+      "required_subjects": {
+        "mathematics": 3,
+        "english": 4
+      },
+      "recommended_subjects": [],
+      "interests": [],
+      "keywords": [
+        "b admin: public administration and economics",
+        "b admin public administration and economics",
+        "department of public administration"
+      ]
+    },
+    {
+      "code": "Q-127",
+      "name": "B Com Accounting Science",
+      "faculty": "fcal",
+      "faculty_name": "Faculty of Commerce, Administration and Law",
+      "department": "Department of Accounting and Auditing",
+      "department_code": "DAA",
+      "duration_years": 4,
+      "min_aps": 28,
+      "admission_requirements": "NSC Degree Endorsement with English and Mathematics level 4",
+      "required_subjects": {
+        "mathematics": 4,
+        "english": 4
+      },
+      "recommended_subjects": [],
+      "interests": [
+        "business",
+        "accounting",
+        "mathematics"
+      ],
+      "keywords": [
+        "b com accounting science",
+        "department of accounting and auditing"
+      ]
+    },
+    {
+      "code": "BCOM-ACC",
+      "name": "B Com in Accounting",
+      "faculty": "fcal",
+      "faculty_name": "Faculty of Commerce, Administration and Law",
+      "department": "Department of Accounting and Auditing",
+      "department_code": "DAA",
+      "duration_years": 3,
+      "min_aps": 28,
+      "admission_requirements": "NSC Degree Endorsement with English and Mathematics level 4",
+      "required_subjects": {
+        "mathematics": 4,
+        "english": 4
+      },
+      "recommended_subjects": [],
+      "interests": [
+        "business",
+        "accounting",
+        "mathematics"
+      ],
+      "keywords": [
+        "accounting",
+        "accountancy",
+        "commerce"
+      ]
+    }
+  ]
+}

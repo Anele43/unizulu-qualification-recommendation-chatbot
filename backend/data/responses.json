@@ -1,0 +1,286 @@
+{
+  "note": "English is complete. isiZulu ('zu') is an AI-generated DRAFT awaiting a first-language speaker's review - see zu_status. Other languages have no section yet and fall back to English. Do not ship a non-English section that a first-language speaker has not checked.",
+  "zu_status": "DRAFT - NOT VERIFIED. The 'zu' section was AI-generated as a starting point and has NOT been checked by a first-language isiZulu speaker. It must be reviewed and corrected before submission. Any key removed from 'zu' falls back to English automatically.",
+  "en": {
+    "greeting": [
+      "Hello! I can help you find out what you can study at UNIZULU. Tell me your subjects and marks, or ask about a specific qualification.",
+      "Hi there! I'm here to help with UNIZULU study options. What would you like to know?"
+    ],
+    "goodbye": [
+      "Good luck with your applications! Come back any time.",
+      "All the best. Feel free to ask again whenever you need to."
+    ],
+    "thanks": [
+      "You're welcome. Anything else you'd like to know?",
+      "Happy to help. Ask me anything else about studying at UNIZULU."
+    ],
+    "ask_faculties": [
+      "UNIZULU has these faculties:\n{faculty_list}\n\nWhich one interests you?"
+    ],
+    "ask_how_to_apply": [
+      "First-year applications to UNIZULU go through the Central Applications Office (CAO) at www.cao.ac.za. You'll need your ID number, your latest school results and the CAO application fee. List your programme choices in order of preference, keep your CAO reference number, and apply for NSFAS funding separately at www.nsfas.org.za. Check the CAO handbook for this year's closing dates."
+    ],
+    "ask_entry_requirements": [
+      "Which qualification are you asking about? For example: Computer Science, Nursing, Accounting, Law, Education or Social Work."
+    ],
+    "ask_recommendation_no_marks": [
+      "I'd love to help. Tell me your subjects and marks, like this:\n\nmaths 72, physical sciences 65, english 68\n\nThen I can show you what you qualify for."
+    ],
+    "recommendation_intro": [
+      "Based on an APS of {aps}, here's what I found:"
+    ],
+    "recommendation_eligible": [
+      "{name}\nYou meet the requirements. APS needed: {aps_required}, yours: {aps_achieved}."
+    ],
+    "recommendation_not_eligible": [
+      "{name}\nNot yet: {reasons}"
+    ],
+    "recommendation_all_eligible": [
+      "Based on an APS of {aps}, you qualify for {count} programmes across {faculties}:"
+    ],
+    "recommendation_all_eligible_next": [
+      "Ask me about any of these for its full requirements, or tell me which one you're aiming for and I'll track your progress."
+    ],
+    "recommendation_none": [
+      "I couldn't find a match with those subjects. You could look at extending your subjects, or ask me about a specific qualification to see what it needs."
+    ],
+    "qualification_requirements": [
+      "{name} ({code})\nFaculty: {faculty}\nDepartment: {department}\nDuration: {duration}\nAPS needed: {aps_required}\nRequired subjects: {required_subjects}\nAdmission requirements: {admission_requirements}"
+    ],
+    "detail_duration": [
+      "{name} takes {value} of full-time study."
+    ],
+    "detail_duration_shared": [
+      "All {count} of these take {value} of full-time study:\n{names}"
+    ],
+    "detail_department": [
+      "{name} is offered by the {value} department."
+    ],
+    "detail_department_shared": [
+      "All {count} of these are offered by the {value} department:\n{names}"
+    ],
+    "detail_faculty": [
+      "{name} is in the {value}."
+    ],
+    "detail_faculty_shared": [
+      "All {count} of these are in the {value}:\n{names}"
+    ],
+    "list_by_faculty": [
+      "The {faculty} offers {count} programmes:"
+    ],
+    "list_by_faculty_none": [
+      "I couldn't find any programmes listed under the {faculty}."
+    ],
+    "list_by_department": [
+      "The {department} department ({code}, {faculty}) offers {count} programmes:"
+    ],
+    "list_by_department_none": [
+      "I couldn't find any programmes listed under the {department} department."
+    ],
+    "list_by_subject": [
+      "{count} programmes require {subjects}:"
+    ],
+    "list_by_subject_none": [
+      "I couldn't find a programme that requires {subjects}. Ask me about a specific qualification to see what it needs."
+    ],
+    "list_by_aps": [
+      "With an APS of {aps} you meet the minimum APS for {count} programmes across {faculties}. Each one also has subject requirements that I can't check from an APS alone - send me your subjects and marks (for example: maths 72, english 65, physical sciences 60) and I'll show only the ones you fully qualify for."
+    ],
+    "list_by_aps_none": [
+      "No programme has a minimum APS of {aps} or lower. The lowest minimum in the catalogue is {lowest}."
+    ],
+    "list_more": [
+      "...and {more} more. Ask about a department to narrow it down."
+    ],
+    "list_what_by": [
+      "I can list programmes by faculty, department, school subject or APS. For example: \"programmes in the Faculty of Education\", \"what does the Computer Science department offer\", \"which courses need physical sciences\" or \"what can I study with an APS of 28\"."
+    ],
+    "unit_ambiguous": [
+      "I'm not sure which one you mean. Did you mean {options}?"
+    ],
+    "qualification_ambiguous": [
+      "I'm not sure which one you mean. Did you mean {options}? Tell me which and I'll give you its requirements."
+    ],
+    "language_corpus_missing": [
+      "I can see you're writing in {language_name}, and I'm still learning to understand questions in {language_name}. You can send me your subjects and marks in any language, or ask your question in English for now."
+    ],
+    "fallback": [
+      "I'm not sure I understood that. You can ask me about:\n- what you can study with your marks\n- entry requirements for a qualification\n- UNIZULU's faculties\n- how to apply",
+      "Sorry, I didn't catch that. Try asking about study options, entry requirements, or how to apply."
+    ],
+    "language_unclear": [
+      "I'm not sure which language you're using. Please choose: English, isiZulu, isiXhosa, siSwati, Sesotho or Afrikaans."
+    ],
+    "qualification_standing_eligible": [
+      "Good news: you meet the requirements for this one. APS needed: {aps_required}, yours: {aps_achieved}."
+    ],
+    "qualification_standing_not_eligible": [
+      "Where you stand right now: {reasons}"
+    ],
+    "subjects_not_recognised": [
+      "I couldn't work out which subject these marks belong to: {marks}. Tell me those subject names in English and I'll add them in."
+    ],
+    "goal_recorded": [
+      "Got it - I'll track your progress towards {qualification_name}. Ask me \"am I on track?\" any time."
+    ],
+    "goal_unknown": [
+      "I'm not sure which qualification you mean. I can track any of these: {options}. Which one?"
+    ],
+    "no_goal_yet": [
+      "Tell me which qualification you're aiming for first - for example \"I want to study nursing\" - and I'll check your progress towards it."
+    ],
+    "subject_advice": [
+      "{qualification_name}\nFaculty: {faculty}\nAPS needed: {aps_required}\n\n{advice}"
+    ],
+    "progress_report": [
+      "{qualification_name}\n{headline}\n\n{advice}"
+    ],
+    "progress_no_marks": [
+      "I don't have any marks for you yet. Send me your latest report and I'll check how you're tracking towards {qualification_name}."
+    ],
+    "ask_for_report": [
+      "Do you have a report for grade {grade} yet? If you do, fill in your subjects and marks and I'll track your progress. If you're only starting the year, tell me the course you're aiming for and I'll tell you which subjects you need."
+    ]
+  },
+  "zu": {
+    "greeting": [
+      "Sawubona! Ngingakusiza ukuthi uthole ukuthi yini ongayifunda e-UNIZULU. Ngitshele izifundo zakho namamaki akho, noma ubuze ngeziqu ezithile.",
+      "Sawubona! Ngilapha ukukusiza ngezinketho zokufunda e-UNIZULU. Ungathanda ukwazi ini?"
+    ],
+    "goodbye": [
+      "Ngikufisela inhlanhla ezicelweni zakho! Buya noma nini.",
+      "Konke okuhle. Ungangabazi ukubuza futhi noma nini lapho udinga khona."
+    ],
+    "thanks": [
+      "Wamukelekile. Kukhona okunye ongathanda ukukwazi?",
+      "Ngiyajabula ukukusiza. Ngibuze noma yini enye mayelana nokufunda e-UNIZULU."
+    ],
+    "ask_faculties": [
+      "I-UNIZULU inalawa mafakhalthi:\n{faculty_list}\n\nIyiphi ekuthakaselayo?"
+    ],
+    "ask_how_to_apply": [
+      "Izicelo zonyaka wokuqala e-UNIZULU zenziwa nge-Central Applications Office (CAO) ku-www.cao.ac.za. Uzodinga inombolo kamazisi wakho, imiphumela yakho yakamuva yesikole, kanye nemali yesicelo ye-CAO. Bhala izifundo ozikhethayo ngokulandelana, ugcine inombolo yakho ye-CAO, bese ufaka isicelo se-NSFAS ngokwehlukana ku-www.nsfas.org.za. Hlola incwadi ye-CAO ukuze uthole izinsuku zokuvala zalo nyaka."
+    ],
+    "ask_entry_requirements": [
+      "Ubuza ngaziphi iziqu? Isibonelo: i-Computer Science, ubuhlengikazi (Nursing), i-Accounting, umthetho (Law), imfundo (Education) noma i-Social Work."
+    ],
+    "ask_recommendation_no_marks": [
+      "Ngingajabula ukukusiza. Ngitshele izifundo zakho namamaki, kanje:\n\nmaths 72, physical sciences 65, english 68\n\nBese ngikukhombisa lokho ofanelekela khona."
+    ],
+    "recommendation_intro": [
+      "Ngokwe-APS engu-{aps}, nakhu engikutholile:"
+    ],
+    "recommendation_eligible": [
+      "{name}\nUyazihlangabezana nezimfuneko. I-APS edingekayo: {aps_required}, eyakho: {aps_achieved}."
+    ],
+    "recommendation_not_eligible": [
+      "{name}\nAkukafiki: {reasons}"
+    ],
+    "recommendation_all_eligible": [
+      "Ngokwe-APS engu-{aps}, ufanelekela izifundo ezingu-{count} emafakhalthini angu-{faculty_count}:"
+    ],
+    "recommendation_all_eligible_next": [
+      "Ngibuze nganoma yisiphi salezi ukuze uthole zonke izimfuneko zaso, noma ungitshele ukuthi yisiphi osihlosile, ngizolandelela inqubekela phambili yakho."
+    ],
+    "recommendation_none": [
+      "Angitholanga okufanelana nalezo zifundo. Ungacabanga ngokwengeza izifundo zakho, noma ungibuze ngeziqu ezithile ukuze ubone ukuthi zidingani."
+    ],
+    "qualification_requirements": [
+      "{name} ({code})\nIfakhalthi: {faculty}\nUmnyango: {department}\nIsikhathi: {duration}\nI-APS edingekayo: {aps_required}\nIzifundo ezidingekayo: {required_subjects}\nIzimfuneko zokwamukelwa: {admission_requirements}"
+    ],
+    "detail_duration": [
+      "{name}: ithatha {value} yokufunda isikhathi esigcwele."
+    ],
+    "detail_duration_shared": [
+      "Zonke lezi ezingu-{count} zithatha {value} yokufunda isikhathi esigcwele:\n{names}"
+    ],
+    "detail_department": [
+      "{name}: inikezwa umnyango we-{value}."
+    ],
+    "detail_department_shared": [
+      "Zonke lezi ezingu-{count} zinikezwa umnyango we-{value}:\n{names}"
+    ],
+    "detail_faculty": [
+      "{name}: ingaphansi kwe-{value}."
+    ],
+    "detail_faculty_shared": [
+      "Zonke lezi ezingu-{count} zingaphansi kwe-{value}:\n{names}"
+    ],
+    "list_by_faculty": [
+      "I-{faculty} inikeza izifundo ezingu-{count}:"
+    ],
+    "list_by_faculty_none": [
+      "Angitholanga zifundo ezibhalwe ngaphansi kwe-{faculty}."
+    ],
+    "list_by_department": [
+      "Umnyango we-{department} ({code}, {faculty}) unikeza izifundo ezingu-{count}:"
+    ],
+    "list_by_department_none": [
+      "Angitholanga zifundo ezibhalwe ngaphansi komnyango we-{department}."
+    ],
+    "list_by_subject": [
+      "Izifundo ezingu-{count} zidinga i-{subjects}:"
+    ],
+    "list_by_subject_none": [
+      "Angitholanga sifundo esidinga i-{subjects}. Ngibuze ngeziqu ezithile ukuze ubone ukuthi zidingani."
+    ],
+    "list_by_aps": [
+      "Nge-APS engu-{aps} uhlangabezana ne-APS encane edingekayo yezifundo ezingu-{count} emafakhalthini angu-{faculty_count}. Isifundo ngasinye sinezimfuneko zezifundo zesikole engingakwazi ukuzihlola nge-APS kuphela - ngithumelele izifundo zakho namamaki (isibonelo: maths 72, english 65, physical sciences 60) ngizokukhombisa kuphela lezo ozifanelekela ngokugcwele."
+    ],
+    "list_by_aps_none": [
+      "Asikho isifundo esine-APS encane engu-{aps} noma ngaphansi. I-APS encane ephansi kakhulu ohlwini ngu-{lowest}."
+    ],
+    "list_more": [
+      "...nezinye ezingu-{more}. Buza ngomnyango othile ukuze unciphise uhlu."
+    ],
+    "list_what_by": [
+      "Ngingabala izifundo ngefakhalthi, ngomnyango, ngesifundo sesikole noma nge-APS. Isibonelo: \"yiziphi izifundo ezisefakhalthi ye-Education\", \"umnyango we-Computer Science unikezani\", \"yiziphi izifundo ezidinga i-physical sciences\" noma \"ngingafundani nge-APS engu-28\"."
+    ],
+    "unit_ambiguous": [
+      "Angiqiniseki ukuthi usho yiphi. Ingabe usho {options}?"
+    ],
+    "qualification_ambiguous": [
+      "Angiqiniseki ukuthi usho yiziphi. Ingabe usho {options}? Ngitshele ukuthi yiziphi, ngizokunika izimfuneko zazo."
+    ],
+    "language_corpus_missing": [
+      "Ngiyabona ukuthi ubhala nge-{language_name}, futhi ngisafunda ukuqonda imibuzo nge-{language_name}. Ungangithumelela izifundo zakho namamaki nganoma yiluphi ulimi, noma ubuze umbuzo wakho ngesiNgisi okwamanje."
+    ],
+    "fallback": [
+      "Angiqiniseki ukuthi ngikuqondile. Ungangibuza nge:\n- lokho ongakufunda ngamamaki akho\n- izimfuneko zokungena zeziqu\n- amafakhalthi e-UNIZULU\n- indlela yokufaka isicelo",
+      "Uxolo, angizwanga kahle. Zama ukubuza ngezinketho zokufunda, izimfuneko zokungena, noma indlela yokufaka isicelo."
+    ],
+    "language_unclear": [
+      "Angiqiniseki ukuthi usebenzisa luphi ulimi. Sicela ukhethe: English, isiZulu, isiXhosa, siSwati, Sesotho noma Afrikaans."
+    ],
+    "qualification_standing_eligible": [
+      "Izindaba ezinhle: uyazihlangabezana nezimfuneko zalesi. I-APS edingekayo: {aps_required}, eyakho: {aps_achieved}."
+    ],
+    "qualification_standing_not_eligible": [
+      "Lapho ume khona manje: {reasons}"
+    ],
+    "subjects_not_recognised": [
+      "Angikwazanga ukuthola ukuthi lawa mamaki angawasiphi isifundo: {marks}. Ngitshele amagama alezo zifundo ngesiNgisi, ngizowafaka."
+    ],
+    "goal_recorded": [
+      "Kulungile - ngizolandelela inqubekela phambili yakho ekuyeni ku-{qualification_name}. Ngibuze ukuthi \"ngisendleleni yini?\" noma nini."
+    ],
+    "goal_unknown": [
+      "Angiqiniseki ukuthi usho yiziphi iziqu. Ngingalandelela noma yiziphi kulezi: {options}. Yiziphi?"
+    ],
+    "no_goal_yet": [
+      "Qala ungitshele ukuthi yiziphi iziqu ozihlosile - isibonelo \"ngifuna ukufunda ubuhlengikazi\" - bese ngihlola inqubekela phambili yakho."
+    ],
+    "subject_advice": [
+      "{qualification_name}\nIfakhalthi: {faculty}\nI-APS edingekayo: {aps_required}\n\n{advice}"
+    ],
+    "progress_report": [
+      "{qualification_name}\n{headline}\n\n{advice}"
+    ],
+    "progress_no_marks": [
+      "Anginawo amamaki akho okwamanje. Ngithumelele umbiko wakho wakamuva, ngizohlola ukuthi uqhuba kanjani ekuyeni ku-{qualification_name}."
+    ],
+    "ask_for_report": [
+      "Usunawo yini umbiko webanga {grade}? Uma unawo, gcwalisa izifundo zakho namamaki ngizolandelela inqubekela phambili yakho. Uma usaqala unyaka, ngitshele isifundo osihlosile ngizokutshela ukuthi yiziphi izifundo zesikole ozidingayo."
+    ]
+  }
+}

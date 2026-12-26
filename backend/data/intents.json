@@ -1,0 +1,409 @@
+{
+  "about": "Every language's intent patterns, in one file. Each top-level key is a language code from SUPPORTED_LANGUAGES in config.py. A language with no section here has no corpus yet - the chatbot still detects it, and Claude (when switched on) can still classify its questions. Non-English sections must be verified by a first-language speaker before submission.",
+  "en": {
+    "intents": [
+      {
+        "name": "greeting",
+        "patterns": [
+          "hello",
+          "hi",
+          "hey",
+          "good morning",
+          "good afternoon",
+          "how are you"
+        ]
+      },
+      {
+        "name": "goodbye",
+        "patterns": [
+          "bye",
+          "goodbye",
+          "thanks bye",
+          "that is all",
+          "see you"
+        ]
+      },
+      {
+        "name": "thanks",
+        "patterns": [
+          "thank you",
+          "thanks",
+          "thank you so much",
+          "appreciate it"
+        ]
+      },
+      {
+        "name": "ask_entry_requirements",
+        "patterns": [
+          "what are the entry requirements",
+          "what do i need to study",
+          "what marks do i need",
+          "what are the admission requirements",
+          "what aps do i need",
+          "requirements for this course",
+          "do i qualify for",
+          "what does it require",
+          "what does this require",
+          "requirements for",
+          "what are the requirements for",
+          "what do i need for",
+          "requirements of",
+          "what are the requirements of",
+          "admission requirements for",
+          "entry requirements for",
+          "what are the admission requirements for",
+          "minimum requirements for",
+          "what do i need to get into",
+          "how do i get into",
+          "requirements to study",
+          "what aps is needed for",
+          "what is the aps for",
+          "what is the minimum aps for",
+          "how many points do i need for",
+          "tell me about",
+          "can i get into",
+          "am i good enough for"
+        ]
+      },
+      {
+        "name": "ask_recommendation",
+        "patterns": [
+          "what can i study",
+          "what should i study",
+          "recommend a course for me",
+          "what courses can i do",
+          "which qualifications suit me",
+          "help me choose a course",
+          "what can i do with my subjects",
+          "what should i do with my marks",
+          "what can i do with these marks",
+          "which course suits me"
+        ]
+      },
+      {
+        "name": "ask_faculties",
+        "patterns": [
+          "what faculties are there",
+          "list the faculties",
+          "what does unizulu offer",
+          "what courses does unizulu have",
+          "tell me about the faculties"
+        ]
+      },
+      {
+        "name": "ask_how_to_apply",
+        "patterns": [
+          "how do i apply",
+          "when do applications open",
+          "where do i apply",
+          "what is the closing date",
+          "application process"
+        ]
+      },
+      {
+        "name": "provide_subjects_and_marks",
+        "patterns": [
+          "i got",
+          "my marks are",
+          "i have maths and physics",
+          "i did life sciences",
+          "my subjects are",
+          "these are my marks",
+          "i scored",
+          "i achieved"
+        ]
+      },
+      {
+        "name": "state_career_goal",
+        "patterns": [
+          "i want to study",
+          "i want to do",
+          "i want to become",
+          "i want to be a",
+          "my dream course is",
+          "i am aiming for",
+          "i would like to study",
+          "my goal is to study"
+        ]
+      },
+      {
+        "name": "ask_subject_advice",
+        "patterns": [
+          "which subjects should i take",
+          "what subjects should i take",
+          "what subjects do i need",
+          "which subjects do i need to take",
+          "what subjects should i choose",
+          "which subjects lead to",
+          "what should i take in grade 10"
+        ]
+      },
+      {
+        "name": "ask_progress",
+        "patterns": [
+          "am i on track",
+          "am i still on track",
+          "how am i doing",
+          "am i doing well",
+          "will i qualify",
+          "do i still qualify",
+          "check my progress",
+          "how are my marks looking"
+        ]
+      },
+      {
+        "name": "ask_duration",
+        "patterns": [
+          "how long is",
+          "how long does it take",
+          "how long does it take to finish",
+          "how many years is",
+          "how many years does it take",
+          "how many years is the course",
+          "what is the duration of",
+          "duration of",
+          "how long will i study",
+          "is it a three year degree"
+        ]
+      },
+      {
+        "name": "ask_department_of",
+        "patterns": [
+          "which department is",
+          "what department is",
+          "which department offers",
+          "what department offers",
+          "which department is it in",
+          "which department does it fall under",
+          "what department runs"
+        ]
+      },
+      {
+        "name": "ask_faculty_of",
+        "patterns": [
+          "which faculty is",
+          "what faculty is",
+          "which faculty offers",
+          "what faculty offers",
+          "which faculty is it in",
+          "which faculty does it fall under",
+          "what faculty does it fall under"
+        ]
+      },
+      {
+        "name": "list_qualifications",
+        "patterns": [
+          "what programmes are in the faculty of",
+          "what courses are in the faculty of",
+          "programmes in the faculty of",
+          "list the programmes in",
+          "list the courses in",
+          "what does the faculty offer",
+          "what programmes does the department offer",
+          "what courses does the department offer",
+          "what does the department offer",
+          "programmes in the department of",
+          "courses offered by the department",
+          "what programmes are in",
+          "which programmes need",
+          "which courses need",
+          "which courses require",
+          "what courses require",
+          "which programmes require",
+          "programmes that require",
+          "courses that need",
+          "which qualifications need",
+          "which courses need an aps of",
+          "courses for an aps of",
+          "programmes with an aps of"
+        ]
+      },
+      {
+        "name": "fallback",
+        "patterns": []
+      }
+    ]
+  },
+  "zu": {
+    "note": "DRAFT - NOT VERIFIED. These isiZulu patterns were AI-generated as a starting point and have NOT been checked by a first-language isiZulu speaker. Per the project rules they must be reviewed, corrected and extended with real learner phrasing before submission. Mirrors the intents in en.json one for one.",
+    "verified_by_first_language_speaker": false,
+    "intents": [
+      {
+        "name": "greeting",
+        "patterns": [
+          "sawubona",
+          "sanibonani",
+          "sawubona unjani",
+          "unjani",
+          "ninjani",
+          "kunjani",
+          "yebo"
+        ]
+      },
+      {
+        "name": "goodbye",
+        "patterns": [
+          "sala kahle",
+          "hamba kahle",
+          "sobonana",
+          "sizobonana",
+          "yilokho kuphela"
+        ]
+      },
+      {
+        "name": "thanks",
+        "patterns": [
+          "ngiyabonga",
+          "siyabonga",
+          "ngiyabonga kakhulu",
+          "ngibonga kakhulu"
+        ]
+      },
+      {
+        "name": "ask_entry_requirements",
+        "patterns": [
+          "yiziphi izidingo zokungena",
+          "ngidingani ukuze ngifunde",
+          "ngidinga amamaki amangaki",
+          "yiziphi izimfuneko zokwamukelwa",
+          "ngidinga i-aps engakanani",
+          "izimfuneko zalesi sifundo",
+          "ngiyafaneleka yini",
+          "kudingeka ini",
+          "yiziphi izimfuneko ze",
+          "ngidingani ukuze ngingene",
+          "ngitshele nge",
+          "ngingangena yini",
+          "ngingafunda yini",
+          "ngicela ukwazi ukuthi ngingafunda yini",
+          "ngidingani ku"
+        ]
+      },
+      {
+        "name": "ask_recommendation",
+        "patterns": [
+          "ngingafundani",
+          "kufanele ngifunde ini",
+          "ngincomele isifundo",
+          "yiziphi izifundo engingazenza",
+          "ngisize ngikhethe isifundo",
+          "ngingenzani ngezifundo zami",
+          "ngingenzani ngamamaki ami",
+          "yisiphi isifundo esingangifanela"
+        ]
+      },
+      {
+        "name": "ask_faculties",
+        "patterns": [
+          "yimaphi amafakhalthi akhona",
+          "ngibalele amafakhalthi",
+          "i-unizulu inikezani",
+          "yiziphi izifundo ezikhona e-unizulu",
+          "ngitshele ngamafakhalthi"
+        ]
+      },
+      {
+        "name": "ask_how_to_apply",
+        "patterns": [
+          "ngifaka kanjani isicelo",
+          "kuvulwa nini ukufaka izicelo",
+          "ngifaka kuphi isicelo",
+          "luyini usuku lokuvala",
+          "kuvalwa nini izicelo",
+          "inqubo yokufaka isicelo"
+        ]
+      },
+      {
+        "name": "provide_subjects_and_marks",
+        "patterns": [
+          "ngithole",
+          "amamaki ami",
+          "izifundo zami",
+          "nanka amamaki ami",
+          "nginezibalo ne-physics",
+          "ngenza isayensi yokuphila",
+          "ngizuze"
+        ]
+      },
+      {
+        "name": "state_career_goal",
+        "patterns": [
+          "ngifuna ukufunda",
+          "ngifuna ukwenza",
+          "ngifuna ukuba",
+          "ngifuna ukuba ngu",
+          "isifundo engisiphuphayo",
+          "inhloso yami ukufunda",
+          "ngingathanda ukufunda"
+        ]
+      },
+      {
+        "name": "ask_subject_advice",
+        "patterns": [
+          "yiziphi izifundo okufanele ngizithathe",
+          "ngidinga ziphi izifundo",
+          "kufanele ngikhethe ziphi izifundo",
+          "yiziphi izifundo eziholela",
+          "kufanele ngithathe ini ebangeni leshumi"
+        ]
+      },
+      {
+        "name": "ask_progress",
+        "patterns": [
+          "ngisendleleni yini",
+          "ngisesendleleni yini",
+          "ngiqhuba kanjani",
+          "ngenza kahle yini",
+          "ngizofaneleka yini",
+          "ngisafaneleka yini",
+          "hlola inqubekela phambili yami",
+          "amamaki ami abukeka kanjani"
+        ]
+      },
+      {
+        "name": "ask_duration",
+        "patterns": [
+          "kuthatha isikhathi esingakanani",
+          "kuthatha iminyaka emingaki",
+          "iminyaka emingaki",
+          "sithatha isikhathi esingakanani lesi sifundo",
+          "isikhathi sesifundo"
+        ]
+      },
+      {
+        "name": "ask_department_of",
+        "patterns": [
+          "ingaphansi komnyango muphi",
+          "yimuphi umnyango",
+          "ikuphi umnyango",
+          "umnyango onikeza"
+        ]
+      },
+      {
+        "name": "ask_faculty_of",
+        "patterns": [
+          "ingaphansi kwefakhalthi ephi",
+          "yiliphi ifakhalthi",
+          "ikuyiphi ifakhalthi",
+          "ifakhalthi enikeza"
+        ]
+      },
+      {
+        "name": "list_qualifications",
+        "patterns": [
+          "yiziphi izifundo ezisefakhalthi ye",
+          "yiziphi izifundo ezisemnyangweni we",
+          "ifakhalthi inikezani",
+          "umnyango unikezani",
+          "yiziphi izifundo ezidinga",
+          "yiziphi izifundo ezifuna",
+          "izifundo ezidinga i-aps ka"
+        ]
+      },
+      {
+        "name": "fallback",
+        "patterns": []
+      }
+    ]
+  }
+}

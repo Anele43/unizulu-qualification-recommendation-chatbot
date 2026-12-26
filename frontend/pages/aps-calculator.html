@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>APS Calculator | UNIZULU UniGuide</title>
+    <meta name="description" content="Choose your subjects, enter your percentages and see your APS and every UNIZULU programme it leads to.">
+    <link rel="icon" href="../assets/img/favicon.jpg">
+    <link rel="stylesheet" href="../assets/css/theme.css">
+    <link rel="stylesheet" href="../assets/css/aps.css">
+</head>
+<body class="aps-page">
+
+<div data-nav="aps"></div>
+
+<header class="aps-hero">
+    <div class="container">
+        <span class="aps-hero__eyebrow">APS Calculator</span>
+        <h1>Work out your APS</h1>
+        <p>
+            Choose each of your subjects, enter your percentage, and see your
+            Admission Point Score and every UNIZULU programme it leads to &mdash;
+            across all four faculties. No account needed.
+        </p>
+    </div>
+</header>
+
+<main class="container aps-layout">
+
+    <!-- ---- The marks form ------------------------------------------ -->
+    <section class="card aps-form-card" aria-labelledby="form-title">
+        <h2 id="form-title">Your subjects</h2>
+        <p class="aps-form-card__hint">
+            Add all your subjects, including Life Orientation. It is shown but
+            not counted in the APS, the way universities work it out.
+        </p>
+
+        <form id="aps-form" novalidate>
+            <div class="aps-rows__head" aria-hidden="true">
+                <span>Subject</span>
+                <span>Percentage</span>
+                <span></span>
+            </div>
+
+            <div id="rows" class="aps-rows"></div>
+
+            <button type="button" class="aps-add" id="add-row">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                     stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+                Add a subject
+            </button>
+
+            <div class="alert alert--error" id="form-error" role="alert"></div>
+
+            <div class="aps-actions">
+                <button type="submit" class="btn btn--primary" id="calculate">
+                    Calculate my APS
+                </button>
+                <button type="button" class="btn btn--outline" id="clear">
+                    Clear
+                </button>
+            </div>
+        </form>
+    </section>
+
+    <!-- ---- The results --------------------------------------------- -->
+    <section class="aps-results" id="results" aria-live="polite">
+        <div class="card aps-empty" id="empty">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
+                 stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="4" y="3" width="16" height="18" rx="2"/>
+                <path d="M8 7h8M8 11h2M12 11h2M16 11h0M8 15h2M12 15h2M8 19h8"/>
+            </svg>
+            <h2>Your results appear here</h2>
+            <p>Fill in your subjects and press <strong>Calculate my APS</strong>.</p>
+        </div>
+
+        <div id="output" hidden>
+            <div class="card aps-score">
+                <div>
+                    <span class="aps-score__label">Your APS</span>
+                    <span class="aps-score__value" id="aps-value">0</span>
+                </div>
+                <p class="aps-score__summary" id="aps-summary"></p>
+            </div>
+
+            <div class="card aps-breakdown">
+                <h2>How it was worked out</h2>
+                <div class="aps-table-wrap">
+                    <table class="aps-table">
+                        <thead>
+                            <tr><th>Subject</th><th>Mark</th><th>Level</th><th>In APS</th></tr>
+                        </thead>
+                        <tbody id="breakdown"></tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div class="card aps-programmes">
+                <div class="aps-programmes__head">
+                    <h2 id="qualify-title">Programmes you qualify for</h2>
+                    <label class="aps-filter">
+                        <span class="sr-only">Filter programmes</span>
+                        <input type="search" id="filter" class="field__input"
+                               placeholder="Filter, e.g. nursing or computer">
+                    </label>
+                </div>
+                <div id="qualify"></div>
+            </div>
+
+            <div class="card aps-programmes aps-programmes--close" id="close-card">
+                <h2 id="close-title">Your APS is enough, but a subject is not</h2>
+                <p class="aps-programmes__note">
+                    For these, your APS meets the minimum, but a required subject
+                    is missing or below the level needed.
+                </p>
+                <div id="close"></div>
+            </div>
+
+            <p class="aps-next">
+                Want the full requirements of one of these?
+                <a href="chatbot.html" class="btn btn--primary btn--as-written">Ask UniGuide</a>
+            </p>
+        </div>
+    </section>
+</main>
+
+<p class="container aps-disclaimer">
+    Programme and APS information comes from the imported UNIZULU catalogue and
+    has not been verified against the official prospectus. Always confirm entry
+    requirements with the university before applying.
+</p>
+
+<div data-footer></div>
+
+<script src="../assets/js/api.js"></script>
+<script src="../assets/js/components.js"></script>
+<script src="../assets/js/aps.js"></script>
+</body>
+</html>

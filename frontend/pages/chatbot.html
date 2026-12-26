@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course Assistant | UNIZULU Course Chatbot</title>
+    <meta name="description" content="Ask the UNIZULU course assistant what you can study, what a programme requires, or whether you are on track.">
+    <link rel="icon" href="../assets/img/favicon.jpg">
+    <link rel="stylesheet" href="../assets/css/theme.css">
+    <link rel="stylesheet" href="../assets/css/chat.css">
+</head>
+<body class="chat-page">
+
+<div data-nav="chatbot"></div>
+
+<main class="chat-wrap">
+
+    <p class="chat__status" id="status">
+        <span id="status-text">No account needed &mdash; I remember your marks for this conversation</span>
+    </p>
+
+    <section class="chat" aria-label="Conversation with the course assistant">
+
+        <!-- ==============================================================
+             HEADER
+             ============================================================== -->
+        <header class="chat__header">
+            <span class="chat__avatar" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                     stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="4" y="8" width="16" height="12" rx="2"/>
+                    <path d="M12 8V4M9 14h.01M15 14h.01M9 17h6M2 13v2M22 13v2"/>
+                </svg>
+            </span>
+
+            <div class="chat__identity">
+                <h1>UniGuide</h1>
+                <p>Ask me anything about our programmes</p>
+
+            </div>
+
+            <div class="chat__header-actions">
+                <button class="chat__icon-btn" id="toggle-trace" type="button"
+                        aria-pressed="false"
+                        title="Show how the answer was worked out">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                         stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <circle cx="12" cy="12" r="10"/>
+                        <path d="M12 16v-4M12 8h.01"/>
+                    </svg>
+                    <span class="sr-only">Show the reasoning behind each answer</span>
+                </button>
+
+                <button class="chat__icon-btn" id="restart" type="button"
+                        title="Start the conversation again">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                         stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M3 12a9 9 0 1 0 3-6.7L3 8"/>
+                        <path d="M3 3v5h5"/>
+                    </svg>
+                    <span class="sr-only">Start again</span>
+                </button>
+            </div>
+        </header>
+
+        <!-- ==============================================================
+             MESSAGES
+             ==============================================================
+             aria-live="polite" so a screen reader announces each new reply
+             without interrupting whatever the learner is doing. -->
+        <div class="chat__messages" id="messages" role="log" aria-live="polite"
+             aria-label="Messages"></div>
+
+        <!-- Quick things to ask, so the learner is never staring at an empty
+             box wondering what this thing can do. -->
+        <div class="suggestions" id="suggestions"></div>
+
+        <!-- ==============================================================
+             COMPOSER
+             ============================================================== -->
+        <form class="chat__composer" id="composer">
+            <label class="sr-only" for="input">Type your message</label>
+            <textarea class="chat__input" id="input" rows="1"
+                      placeholder="Type a subject, interest, or career&hellip;"
+                      maxlength="1000" autocomplete="off"></textarea>
+
+            <button class="chat__send" type="submit" id="send" aria-label="Send message">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                     stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/>
+                </svg>
+            </button>
+        </form>
+    </section>
+
+    <p class="chat__note">
+        This assistant works from placeholder programme data for a student
+        project. Confirm any entry requirement with the
+        <a href="https://www.unizulu.ac.za" target="_blank" rel="noopener">official
+        UNIZULU prospectus</a> before you apply.
+        <br>
+        Your marks are remembered for this conversation only. Press restart to
+        clear them.
+    </p>
+</main>
+
+<script src="../assets/js/api.js"></script>
+<script src="../assets/js/components.js"></script>
+<script src="../assets/js/chat.js"></script>
+</body>
+</html>

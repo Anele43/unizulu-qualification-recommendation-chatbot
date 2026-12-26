@@ -1,0 +1,13 @@
+# Secrets - the API key lives here, it must never be committed.
+.env
+
+# The database holds learners' personal information and marks. Never commit it.
+*.db
+*.db-journal
+*.sqlite3
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+venv/

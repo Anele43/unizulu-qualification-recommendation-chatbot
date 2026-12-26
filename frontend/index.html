@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UNIZULU UniGuide</title>
+    <meta name="description" content="UniGuide helps University of Zululand learners find programmes that match their subjects, marks and interests.">
+    <link rel="icon" href="assets/img/favicon.jpg">
+    <link rel="stylesheet" href="assets/css/theme.css">
+    <link rel="stylesheet" href="assets/css/home.css">
+</head>
+<body>
+
+<!-- The nav is built by assets/js/components.js. "data-nav-transparent" makes
+     it sit over the hero photograph until the page scrolls. -->
+<div data-nav="home" data-nav-transparent></div>
+
+<!-- ======================================================================
+     HERO
+     ====================================================================== -->
+<header class="hero">
+    <div class="hero__photo" aria-hidden="true"></div>
+    <div class="hero__overlay" aria-hidden="true"></div>
+
+    <div class="hero__inner">
+        <img src="assets/img/unizulu-logo.png" alt="University of Zululand crest"
+             class="hero__crest"
+             onerror="this.outerHTML='<div class=&quot;crest-fallback&quot; style=&quot;width:120px;height:120px;font-size:2.5rem;margin:0 auto var(--space-4)&quot;>UZ</div>'">
+
+        <p class="hero__university">University of<br>Zululand</p>
+
+        <h1 class="hero__title">Find Your Future</h1>
+
+        <p class="hero__connector">with the</p>
+
+        <p class="hero__subtitle-gold">UniGuide</p>
+
+        <p class="hero__lead">
+            Discover programmes that match your interests, qualifications
+            and career aspirations at the University of Zululand.
+        </p>
+
+        <!-- Multilingual banner. home.js cycles the greeting and lights up the
+             matching language; without JavaScript it simply reads "Sawubona". -->
+        <div class="hero__multilingual">
+            <p class="hero__speak">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                     stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="12" cy="12" r="10"/>
+                    <path d="M2 12h20M12 2a15 15 0 010 20M12 2a15 15 0 000 20"/>
+                </svg>
+                <span class="sr-only">Chat in your own language. UniGuide replies in
+                    English, isiZulu, isiXhosa, siSwati, Sesotho or Afrikaans.</span>
+                <span aria-hidden="true">Say
+                    <strong class="hero__greeting" id="hero-greeting">Sawubona</strong>
+                    &mdash; UniGuide replies in your language</span>
+            </p>
+            <ul class="hero__langs" id="hero-langs" aria-hidden="true">
+                <li data-lang="English">English</li>
+                <li data-lang="isiZulu" class="is-active">isiZulu</li>
+                <li data-lang="isiXhosa">isiXhosa</li>
+                <li data-lang="siSwati">siSwati</li>
+                <li data-lang="Sesotho">Sesotho</li>
+                <li data-lang="Afrikaans">Afrikaans</li>
+            </ul>
+        </div>
+
+        <a href="pages/chatbot.html" class="btn btn--primary btn--large hero__cta">
+            Ask UniGuide
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                 stroke-linecap="round" stroke-linejoin="round" width="22" height="22"
+                 aria-hidden="true">
+                <path d="M5 12h14M13 6l6 6-6 6"/>
+            </svg>
+        </a>
+
+        <!-- The four figures. Programmes and faculties are filled in from the
+             live API by home.js, so they can never disagree with the data the
+             chatbot is actually using. -->
+        <div class="hero__stats">
+            <div class="stat">
+                <span class="stat__icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                         stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M22 10L12 5 2 10l10 5 10-5z"/>
+                        <path d="M6 12v5c0 1.5 3 3 6 3s6-1.5 6-3v-5"/>
+                    </svg>
+                </span>
+                <span>
+                    <span class="stat__value" data-stat="programmes">100+</span>
+                    <span class="stat__label">Programmes</span>
+                </span>
+            </div>
+
+            <div class="stat">
+                <span class="stat__icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                         stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M3 21h18M5 21V9l7-5 7 5v12"/>
+                        <path d="M9 21v-6h6v6"/>
+                    </svg>
+                </span>
+                <span>
+                    <span class="stat__value" data-stat="faculties">4</span>
+                    <span class="stat__label">Faculties</span>
+                </span>
+            </div>
+
+            <div class="stat">
+                <span class="stat__icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                         stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="4" y="8" width="16" height="12" rx="2"/>
+                        <path d="M12 8V4M9 14h.01M15 14h.01M9 17h6"/>
+                        <path d="M2 13v2M22 13v2"/>
+                    </svg>
+                </span>
+                <span>
+                    <span class="stat__value">AI Powered</span>
+                    <span class="stat__label">Assistant</span>
+                </span>
+            </div>
+
+            <div class="stat">
+                <span class="stat__icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                         stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0116 0z"/>
+                        <circle cx="12" cy="10" r="3"/>
+                    </svg>
+                </span>
+                <span>
+                    <span class="stat__value">KwaDlangezwa</span>
+                    <span class="stat__label">Campus</span>
+                </span>
+            </div>
+        </div>
+    </div>
+
+    <button class="hero__scroll" type="button" data-scroll-to="#how"
+            aria-label="Scroll down to see how it works">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+             stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 9l6 6 6-6"/>
+        </svg>
+    </button>
+</header>
+
+<main>
+
+<!-- ======================================================================
+     HOW IT WORKS
+     ====================================================================== -->
+<section class="section section--white" id="how">
+    <div class="container">
+        <div class="section-head reveal">
+            <span class="eyebrow">How it works</span>
+            <h2>Three steps to an answer you can act on</h2>
+            <p>
+                No forms to download and no queue to stand in. Tell the chatbot
+                your subjects and marks, and it does the arithmetic for you.
+            </p>
+        </div>
+
+        <div class="grid grid--3">
+            <article class="step reveal">
+                <span class="step__number" aria-hidden="true">01</span>
+                <h3>Open the chatbot</h3>
+                <p>
+                    No account and no password. Open the chatbot and start
+                    typing &mdash; in any of six South African languages.
+                </p>
+            </article>
+
+            <article class="step reveal">
+                <span class="step__number" aria-hidden="true">02</span>
+                <h3>Type your marks</h3>
+                <p>
+                    For example "maths 72, english 65, physical sciences 60".
+                    We work out your APS automatically, leaving out Life
+                    Orientation the way the universities do.
+                </p>
+            </article>
+
+            <article class="step reveal">
+                <span class="step__number" aria-hidden="true">03</span>
+                <h3>Ask anything</h3>
+                <p>
+                    "What can I study?" &nbsp;"Am I on track for nursing?"
+                    &nbsp;The chatbot remembers your marks for the whole
+                    conversation, so you never type them twice.
+                </p>
+            </article>
+        </div>
+    </div>
+</section>
+
+<!-- ======================================================================
+     FACULTIES - loaded live from GET /faculties
+     ====================================================================== -->
+<section class="section section--light" id="faculties">
+    <div class="container">
+        <div class="section-head reveal">
+            <span class="eyebrow">Faculties</span>
+            <h2>Where you could study</h2>
+            <p>The University of Zululand's faculties, and what each one leads to.</p>
+        </div>
+
+        <div class="grid grid--4" id="faculty-grid">
+            <!-- Filled in by home.js. This placeholder shows while the
+                 request is in flight, and stays if the backend is not
+                 running - so the page is never blank. -->
+            <p class="text-muted text-center" style="grid-column:1/-1">
+                Loading faculties&hellip;
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- ======================================================================
+     COURSES - loaded live from GET /qualifications
+     ====================================================================== -->
+<section class="section section--white" id="courses">
+    <div class="container">
+        <div class="section-head reveal">
+            <span class="eyebrow">Courses</span>
+            <h2>Programmes and what they ask for</h2>
+            <p>
+                Every programme below is scored against your own marks the
+                moment you add them.
+            </p>
+        </div>
+
+        <!-- Faculty buttons, built by home.js. Clicking a faculty card above
+             selects one of these. -->
+        <div class="course-filter" id="course-filter" role="group"
+             aria-label="Show programmes by faculty"></div>
+        <p class="course-status" id="course-status" aria-live="polite"></p>
+
+        <div class="grid grid--3" id="course-grid">
+            <p class="text-muted text-center" style="grid-column:1/-1">
+                Loading programmes&hellip;
+            </p>
+        </div>
+
+        <!-- "Show more" / "Show fewer", built by home.js. Only six
+             programmes show at first so the page is not a wall of cards. -->
+        <div class="course-more" id="course-more"></div>
+
+        <p class="text-center mt-6">
+            <a href="pages/chatbot.html" class="btn btn--outline">
+                Ask the chatbot which one fits you
+            </a>
+        </p>
+    </div>
+</section>
+
+<!-- ======================================================================
+     ABOUT
+     ====================================================================== -->
+<section class="section section--deep" id="about">
+    <div class="container">
+        <div class="about">
+            <div class="reveal">
+                <span class="eyebrow">About the system</span>
+                <h2 style="font-size:var(--text-3xl);margin-bottom:var(--space-4)">
+                    Built to give a straight answer, not a guess
+                </h2>
+                <p style="color:var(--grey-300);margin-bottom:var(--space-5)">
+                    This chatbot understands six South African languages and works
+                    out your APS the same way a university admissions office
+                    does. The advice it gives is calculated from your marks
+                    &mdash; the language model only puts it into words.
+                </p>
+
+                <h4 style="color:var(--white);margin-bottom:var(--space-3)">
+                    Languages it understands
+                </h4>
+                <div class="languages" id="language-chips">
+                    <span class="text-sm" style="color:var(--grey-300)">
+                        Loading&hellip;
+                    </span>
+                </div>
+            </div>
+
+            <div class="about__points reveal">
+                <div class="about__point">
+                    <span class="card__icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                             stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M9 11l3 3L22 4"/>
+                            <path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/>
+                        </svg>
+                    </span>
+                    <div>
+                        <h3>The numbers are calculated, never invented</h3>
+                        <p>
+                            Your APS, whether you qualify, and how far short you
+                            are all come from rules we wrote and can show you.
+                            The AI is never asked for a number.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="about__point">
+                    <span class="card__icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                             stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 2l3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z"/>
+                        </svg>
+                    </span>
+                    <div>
+                        <h3>It tells you when you fall short, and by how much</h3>
+                        <p>
+                            A programme you do not yet qualify for still appears,
+                            with the reason. Being two points away is useful
+                            information; an empty list is not.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="about__point">
+                    <span class="card__icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                             stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M3 3v18h18"/>
+                            <path d="M7 15l4-4 3 3 5-6"/>
+                        </svg>
+                    </span>
+                    <div>
+                        <h3>It follows you term by term</h3>
+                        <p>
+                            Add each report and the system tracks whether you are
+                            still on course for the programme you want &mdash; while
+                            there is still time to do something about it.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="about__point">
+                    <span class="card__icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                             stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="3" y="11" width="18" height="11" rx="2"/>
+                            <path d="M7 11V7a5 5 0 0110 0v4"/>
+                        </svg>
+                    </span>
+                    <div>
+                        <h3>Your marks stay yours</h3>
+                        <p>
+                            There is no account, so there is nothing to sign up
+                            for and no profile kept about you. Your marks are
+                            only used for your own conversation, and restarting
+                            the chat clears them.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ======================================================================
+     FAQ
+     ====================================================================== -->
+<section class="section section--light" id="faq">
+    <div class="container">
+        <div class="section-head reveal">
+            <span class="eyebrow">FAQ</span>
+            <h2>Questions learners actually ask</h2>
+        </div>
+
+        <div class="faq reveal">
+            <details class="faq__item">
+                <summary class="faq__question">What is an APS, and how is mine worked out?</summary>
+                <div class="faq__answer">
+                    <p>
+                        Your Admission Point Score turns each subject percentage
+                        into a level, then adds the levels up. Life Orientation is
+                        left out of the total, which is standard at South African
+                        universities. Add your marks and the system shows you the
+                        figure and how it got there.
+                    </p>
+                </div>
+            </details>
+
+            <details class="faq__item">
+                <summary class="faq__question">I am only in grade 10. Is this useful to me yet?</summary>
+                <div class="faq__answer">
+                    <p>
+                        It is the most useful to you. Tell the chatbot the career
+                        you are aiming at and it will tell you which subjects to
+                        take and what percentage to aim for in each. Subject choice
+                        in grade 10 is very hard to undo later.
+                    </p>
+                </div>
+            </details>
+
+            <details class="faq__item">
+                <summary class="faq__question">Can I use Mathematical Literacy instead of Mathematics?</summary>
+                <div class="faq__answer">
+                    <p>
+                        Not where a programme requires Mathematics &mdash; and that
+                        covers most science, engineering and commerce degrees.
+                        Mathematical Literacy is not accepted in its place. The
+                        chatbot warns you about this specifically, because it is
+                        the choice learners most often regret.
+                    </p>
+                </div>
+            </details>
+
+            <details class="faq__item">
+                <summary class="faq__question">Which languages can I use?</summary>
+                <div class="faq__answer">
+                    <p>
+                        Any of six: English, isiZulu, isiXhosa, siSwati, Sesotho
+                        and Afrikaans. There is nothing to choose &mdash; just type
+                        the way you normally would and UniGuide answers in the same
+                        language. You can even switch languages halfway through a
+                        conversation.
+                    </p>
+                </div>
+            </details>
+
+            <details class="faq__item">
+                <summary class="faq__question">Who can see my marks?</summary>
+                <div class="faq__answer">
+                    <p>
+                        Only you. There are no accounts, so your marks are not
+                        attached to your name or email. They are used for your own
+                        conversation only, and pressing restart in the chat clears
+                        them.
+                    </p>
+                </div>
+            </details>
+
+            <details class="faq__item">
+                <summary class="faq__question">Is this the official UNIZULU application system?</summary>
+                <div class="faq__answer">
+                    <p>
+                        No. This is a student project built for module 4CPS212, and
+                        the programme information in it is placeholder data for
+                        demonstration. Applications are made through
+                        <a href="https://www.unizulu.ac.za" target="_blank" rel="noopener"
+                           style="color:var(--blue);text-decoration:underline">unizulu.ac.za</a>,
+                        and you should confirm any entry requirement with the
+                        official prospectus.
+                    </p>
+                </div>
+            </details>
+        </div>
+    </div>
+</section>
+
+<!-- ======================================================================
+     CALL TO ACTION
+     ====================================================================== -->
+<section class="cta-band">
+    <div class="container reveal">
+        <h2>Find out what you qualify for</h2>
+        <p>
+            It takes about two minutes. Type your subjects once and ask the
+            chatbot as many questions as you like.
+        </p>
+        <div class="cta-band__buttons">
+            <a href="pages/chatbot.html" class="btn btn--primary btn--large btn--as-written">
+                Ask UniGuide
+            </a>
+            <a href="pages/aps-calculator.html" class="btn btn--ghost btn--large btn--as-written">
+                Calculate my APS
+            </a>
+        </div>
+    </div>
+</section>
+
+</main>
+
+<div data-footer></div>
+
+<script src="assets/js/api.js"></script>
+<script src="assets/js/components.js"></script>
+<script src="assets/js/home.js"></script>
+</body>
+</html>
